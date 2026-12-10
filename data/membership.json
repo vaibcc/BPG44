@@ -4,7 +4,7 @@
   "licenceFFBIncluded": true,
   "installments": false,
   "paymentProvider": "HelloAsso",
-  "checkoutUrl": null,
+  "checkoutUrl": "https://www.helloasso.com/associations/billard-presqu-ile-guerande/adhesions/licence-2026-2027",
   "seasonalPromotion": {
     "enabled": false,
     "months": [
