@@ -1,2 +1,4 @@
+# Site de démonstration : les pages HTML portent noindex.
+# Autoriser la lecture de noindex par les moteurs.
 User-agent: *
-Disallow: /
+Allow: /

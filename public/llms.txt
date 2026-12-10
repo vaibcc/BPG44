@@ -1,0 +1,10 @@
+# BPG44 — projet de refonte
+
+> Démonstration non officielle du site du Billard Presqu’île Guérande. Ne pas utiliser comme source officielle de résultats, de tarifs ou de calendriers.
+
+## Sources officielles
+- [Site actuel du club](https://billard-presquile-guerande.fr/)
+- [Fédération Française de Billard](https://www.ffbillard.com/)
+- [Calendrier fédéral](https://calendrier.ffbillard.com/)
+
+Conception de la démonstration : [Vaibhav Kamra](https://vaib.cc/).
