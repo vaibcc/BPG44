@@ -1,0 +1,72 @@
+{
+  "season": "2026–2027",
+  "registration": "Toute l’année",
+  "licenceFFBIncluded": true,
+  "installments": false,
+  "paymentProvider": "HelloAsso",
+  "checkoutUrl": null,
+  "seasonalPromotion": {
+    "enabled": false,
+    "months": [
+      9,
+      10
+    ]
+  },
+  "adults": [
+    {
+      "id": "anglais",
+      "name": "Anglais",
+      "price": 100,
+      "features": [
+        "Licence FFB et adhésion au club",
+        "École de billard",
+        "Blackball à tarif réduit",
+        "Accès aux compétitions FFB"
+      ]
+    },
+    {
+      "id": "anglais-americain",
+      "name": "Anglais + américain",
+      "price": 200,
+      "features": [
+        "Licence FFB et adhésion au club",
+        "Accès illimité à la salle de Saint-Joachim",
+        "Accès 24h/24 à Saint-Joachim"
+      ]
+    },
+    {
+      "id": "multi",
+      "name": "Multidisciplines",
+      "price": 300,
+      "features": [
+        "Licence FFB et adhésion au club",
+        "Accès illimité à Saint-Joachim",
+        "Billard français à La Turballe",
+        "Accès 7j/7 à La Turballe"
+      ]
+    }
+  ],
+  "youth": [
+    {
+      "id": "jeune",
+      "name": "Licence jeune",
+      "price": 35,
+      "features": [
+        "Moins de 21 ans",
+        "Licence FFB et adhésion"
+      ]
+    },
+    {
+      "id": "jeune-ecole",
+      "name": "Licence + école",
+      "price": 70,
+      "features": [
+        "Moins de 21 ans",
+        "Licence FFB et adhésion",
+        "École de billard"
+      ]
+    }
+  ],
+  "passSportSource": "https://billard-presquile-guerande.fr/les-packs-billard/",
+  "publicHelloAssoProfile": "https://www.helloasso.com/associations/billard-presqu-ile-guerande"
+}

@@ -21,3 +21,7 @@ Cinq articles réécrits, routes historiques conservées pour ces articles, agen
 ## Choix technique
 
 Cette première version utilise HTML/CSS/JS sans dépendance de production pour faciliter les aperçus et les déploiements. Passage à un générateur statique envisageable lors de la migration complète.
+
+## Adhésions
+
+Page `public/les-packs-billard/` : cinq formules, licence FFB incluse, paiement unique HelloAsso, adhésion possible toute l’année. Aucun checkout actif sans URL officielle de campagne. Les informations Pass’Sport renvoient à la source actuelle, sans modifier le montant. Le menu principal reste centré sur les actualités et le sport ; bouton Adhérer et accès en pied de page. La bannière saisonnière septembre/octobre est désactivée par défaut dans `public/assets/membership.js`. `data/membership.json` documente les paramètres ; les pages statiques et le script doivent être synchronisés lors des modifications jusqu’à la mise en place d’un générateur. Aucun changement de domaine officiel.
