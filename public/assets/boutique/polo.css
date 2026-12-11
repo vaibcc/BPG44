@@ -1,54 +1,54 @@
 
-.bpg-inner.shop-page{--cyan:#4dc8e9;--paper:#f5f6f7;--ink:#071017;background:#071017}
+.bpg-inner.shop-page{background:var(--ink)}
 .shop-page main{padding-top:96px}
 .shop-shell{width:min(1360px,calc(100% - 48px));margin:auto}
 .shop-intro{padding:clamp(38px,6vw,82px) 0 24px;display:flex;justify-content:space-between;align-items:end;gap:24px}
 .shop-intro h1{font-size:clamp(43px,8vw,112px);line-height:.91;letter-spacing:-.075em;margin:12px 0 0;font-weight:780}
-.shop-intro p{max-width:360px;color:#aabdc8;font-size:15px;line-height:1.6}
+.shop-intro p{max-width:360px;color:#b9d1cc;font-size:15px;line-height:1.6}
 .polo-experience{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr);gap:clamp(20px,4vw,70px);align-items:start;position:relative}
 .polo-story{grid-column:1;grid-row:1;min-width:0}
 .polo-step{min-height:64vh;display:flex;justify-content:center;flex-direction:column;padding:36px 0;border-top:1px solid #ffffff20;gap:18px}
 .polo-step:first-child{min-height:72vh;border-top:0}
 .polo-step:last-child{min-height:50vh}
-.polo-step .chapter{font-size:11px;font-weight:800;letter-spacing:.18em;color:#4dc8e9}
+.polo-step .chapter{font-size:11px;font-weight:800;letter-spacing:.18em;color:var(--cyan)}
 .polo-step h2{font-size:clamp(34px,5.2vw,72px);line-height:1.01;margin:0;letter-spacing:-.06em;max-width:600px}
-.polo-step p{color:#c6d2d9;font-size:clamp(15px,1.4vw,18px);line-height:1.7;max-width:430px}
-.polo-swatches{display:flex;align-items:center;gap:10px;font-size:12px;color:#b8c5ce}
+.polo-step p{color:#c5d9d4;font-size:clamp(15px,1.4vw,18px);line-height:1.7;max-width:430px}
+.polo-swatches{display:flex;align-items:center;gap:10px;font-size:12px;color:#b9d1cc}
 .polo-swatches i{width:24px;height:24px;border:1px solid #ffffff50;border-radius:50%;display:block}
-.polo-feature{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#b4cad4}
+.polo-feature{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#b9d1cc}
 .polo-feature span{border:1px solid #ffffff28;border-radius:999px;padding:8px 12px}
-.polo-stage{grid-column:2;grid-row:1;position:sticky;top:100px;border-radius:24px;min-width:0;background:radial-gradient(ellipse at 50% 35%,#254552 0,#111f2a 45%,#080f15 80%);border:1px solid #8cc4d52b;overflow:hidden;box-shadow:0 24px 80px #0005}
-.polo-stage-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 22px 0;position:relative;z-index:2;font-size:10px;letter-spacing:.13em;color:#a4b9c5}
-.polo-stage-top strong{color:#64d8f3}
+.polo-stage{grid-column:2;grid-row:1;position:sticky;top:100px;border-radius:24px;min-width:0;background:radial-gradient(ellipse at 50% 35%,#225650 0,#123a38 45%,#07191e 80%);border:1px solid #aee6dd40;overflow:hidden;box-shadow:0 24px 80px #0005}
+.polo-stage-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 22px 0;position:relative;z-index:2;font-size:10px;letter-spacing:.13em;color:#a9c5be}
+.polo-stage-top strong{color:var(--cyan)}
 .polo-view{height:clamp(410px,58vh,650px);position:relative;overflow:hidden}
 .polo-view canvas{width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;outline-offset:-5px}
 .polo-view canvas:active{cursor:grabbing}
-.polo-view canvas:focus-visible{outline:2px solid #4dc8e9}
+.polo-view canvas:focus-visible{outline:2px solid var(--cyan)}
 .polo-fallback{height:100%;width:100%;display:flex;align-items:center;justify-content:center;position:absolute;inset:0;padding:16px;flex-direction:column;gap:10px}
 .polo-fallback img{width:100%;height:calc(100% - 34px);object-fit:contain;min-height:0;border-radius:14px}
-.polo-fallback span{font-size:12px;color:#c6d2d9}
+.polo-fallback span{font-size:12px;color:#c5d9d4}
 .polo-fallback[hidden],.polo-controls[hidden]{display:none}
-.polo-status{font-size:12px;color:#b8cbd5;padding:0 22px 12px}
-.polo-controls{display:flex;flex-direction:column;gap:12px;padding:14px 20px 20px;border-top:1px solid #ffffff14;background:#0a131bdd}
+.polo-status{font-size:12px;color:#b9d1cc;padding:0 22px 12px}
+.polo-controls{display:flex;flex-direction:column;gap:12px;padding:14px 20px 20px;border-top:1px solid #ffffff14;background:#07191edd}
 .polo-buttons{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.polo-buttons button{font:inherit;font-size:12px;color:#e2eef3;background:#152733;border:1px solid #ffffff26;border-radius:999px;padding:9px 13px;cursor:pointer}
-.polo-buttons button[aria-pressed=true]{color:#071017;background:#4dc8e9;border-color:#4dc8e9;font-weight:700}
-.polo-buttons button:focus-visible,.polo-controls input:focus-visible{outline:2px solid #4dc8e9;outline-offset:3px}
-.polo-range{display:flex;align-items:center;gap:12px;font-size:12px;color:#c6d2d9}
-.polo-range input{flex:1;min-width:0;accent-color:#4dc8e9}
+.polo-buttons button{font:inherit;font-size:12px;color:#e4ece8;background:#123a38;border:1px solid #ffffff26;border-radius:999px;padding:9px 13px;cursor:pointer}
+.polo-buttons button[aria-pressed=true]{color:var(--ink);background:var(--cyan);border-color:var(--cyan);font-weight:700}
+.polo-buttons button:focus-visible,.polo-controls input:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.polo-range{display:flex;align-items:center;gap:12px;font-size:12px;color:#c5d9d4}
+.polo-range input{flex:1;min-width:0;accent-color:var(--cyan)}
 .polo-range output{min-width:42px;text-align:right;font-variant-numeric:tabular-nums}
-.polo-name{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:#c6d2d9}
-.polo-name input{font:inherit;min-width:0;flex:1;background:#101e28;color:#fff;border:1px solid #ffffff40;border-radius:8px;padding:9px 12px}
-.polo-note{padding:20px 0 28px;color:#a4b9c5;font-size:13px;line-height:1.6}
+.polo-name{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:#c5d9d4}
+.polo-name input{font:inherit;min-width:0;flex:1;background:#102825;color:#fff;border:1px solid #ffffff40;border-radius:8px;padding:9px 12px}
+.polo-note{padding:20px 0 28px;color:#a9c5be;font-size:13px;line-height:1.6}
 .polo-reference{padding:52px 0 72px;border-top:1px solid #ffffff20}
 .polo-reference h2{font-size:clamp(28px,4vw,48px);margin:12px 0 24px}
 .polo-reference-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
-.polo-reference figure{margin:0;overflow:hidden;border-radius:15px;background:#101f29;border:1px solid #ffffff18}
+.polo-reference figure{margin:0;overflow:hidden;border-radius:15px;background:#123a38;border:1px solid #ffffff18}
 .polo-reference img{width:100%;height:clamp(170px,23vw,300px);object-fit:cover;display:block}
-.polo-reference figcaption{font-size:13px;padding:14px;color:#c5d5df}
-.polo-order{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:22px;border:1px solid #4dc8e955;padding:clamp(25px,4vw,50px);border-radius:20px;background:#102633;margin:0 0 60px}
+.polo-reference figcaption{font-size:13px;padding:14px;color:#c5d9d4}
+.polo-order{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:22px;border:1px solid #aee6dd55;padding:clamp(25px,4vw,50px);border-radius:20px;background:#123a38;margin:0 0 60px}
 .polo-order h2{font-size:clamp(25px,3vw,42px);margin:0 0 12px}
-.polo-order p{max-width:680px;color:#c6d2d9;line-height:1.6}
+.polo-order p{max-width:680px;color:#c5d9d4;line-height:1.6}
 @media(max-width:850px){.shop-shell{width:calc(100% - 28px)}.shop-intro{display:block}.shop-intro p{margin:18px 0}.polo-experience{display:flex;flex-direction:column;gap:20px}.polo-stage{position:relative;top:auto;width:100%;order:-1}.polo-view{height:clamp(350px,58vh,540px)}.polo-step,.polo-step:first-child,.polo-step:last-child{min-height:auto;padding:35px 5px}.polo-reference-grid{grid-template-columns:1fr}.polo-reference img{height:auto;max-height:420px;object-fit:contain}.polo-stage-top{padding:15px 14px 0}.polo-controls{padding:12px 14px}.polo-buttons button{padding:8px 11px}}
 @media(prefers-reduced-motion:reduce){.shop-page *{scroll-behavior:auto!important}}
 

@@ -185,17 +185,13 @@ void main() {
 const body=document.body;if(!body||document.getElementById('bpg-aurora'))return;
 const layer=document.createElement('div');layer.id='bpg-aurora';layer.setAttribute('aria-hidden','true');
 const canvas=document.createElement('canvas');canvas.hidden=true;layer.append(canvas);body.prepend(layer);body.classList.add('has-aurora');
-const path=location.pathname;
-const profile=body.classList.contains('bpg-experience')?{strength:.86,scene:true}:body.classList.contains('shop-page')?{strength:.85,scene:true}:/\/(?:ecole|academie|partenaires)(?:\/|$)/.test(path)?{strength:.47,scene:false}:/\/galerie(?:\/|$)/.test(path)?{strength:.36,scene:false}:{strength:.30,scene:false};
+const profile={strength:.86,scene:body.classList.contains('bpg-experience')||body.classList.contains('shop-page')};
 body.style.setProperty('--aurora-strength',String(profile.strength));
 const reduced=matchMedia('(prefers-reduced-motion: reduce)'),mobile=matchMedia('(max-width:760px)');
-let saved=false;try{saved=localStorage.getItem('bpg44-aurora-paused')==='1';}catch{}
-const button=document.createElement('button');button.type='button';button.className='aurora-toggle';button.hidden=true;body.append(button);
-let gl=null,program=null,vao=null,u={},raf=0,last=0,flow=0.8,paused=saved,failed=false,ready=false,px=.5,py=.5,mx=.5,my=.5,inside=false;
-function syncButton(){button.textContent=paused?'Animer le fond':'Mettre le fond en pause';button.setAttribute('aria-pressed',String(paused));}
+let gl=null,program=null,vao=null,u={},raf=0,last=0,flow=0.8,failed=false,ready=false,px=.5,py=.5,mx=.5,my=.5,inside=false;
 function stop(){if(raf)cancelAnimationFrame(raf);raf=0;last=0;}
 function staticOnly(){return reduced.matches||mobile.matches||failed;}
-function shouldAnimate(){return ready&&!paused&&!document.hidden&&!staticOnly();}
+function shouldAnimate(){return ready&&!document.hidden&&!staticOnly();}
 function schedule(){if(!raf&&shouldAnimate())raf=requestAnimationFrame(frame);}
 function compile(type,source){const s=gl.createShader(type);if(!s)throw Error('Shader allocation');gl.shaderSource(s,source);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){const log=gl.getShaderInfoLog(s);gl.deleteShader(s);throw Error(log||'Shader compilation');}return s;}
 function initialize(){
@@ -209,8 +205,8 @@ function initialize(){
   vao=gl.createVertexArray();gl.bindVertexArray(vao);gl.useProgram(program);
   const count=gl.getProgramParameter(program,gl.ACTIVE_UNIFORMS);
   for(let i=0;i<count;i++){const info=gl.getActiveUniform(program,i);if(info)u[info.name.replace(/\[0\]$/,'')]=gl.getUniformLocation(program,info.name);}
-  ready=true;resize();draw();canvas.hidden=false;button.hidden=false;syncButton();schedule();
- }catch(e){failed=true;ready=false;canvas.hidden=true;button.hidden=true;console.warn('BPG44 aurora fallback:',e);}
+  ready=true;resize();draw();canvas.hidden=false;schedule();
+ }catch(e){failed=true;ready=false;canvas.hidden=true;console.warn('BPG44 aurora fallback:',e);}
 }
 function resize(){if(!ready)return;const w=Math.max(1,layer.clientWidth),h=Math.max(1,layer.clientHeight);const ratio=Math.min(profile.scene?.38:.50,960/w,600/h);canvas.width=Math.max(1,Math.round(w*ratio));canvas.height=Math.max(1,Math.round(h*ratio));}
 const pulses=new Float32Array(16);
@@ -218,7 +214,7 @@ function draw(){
  if(!ready||gl.isContextLost())return;
  gl.viewport(0,0,canvas.width,canvas.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.useProgram(program);gl.bindVertexArray(vao);
  gl.uniform2f(u.uResolution,canvas.width,canvas.height);gl.uniform1f(u.uFlow,flow);gl.uniform1f(u.uHue,flow*.2);
- gl.uniform1f(u.uScale,1.5);gl.uniform1f(u.uBrightness,.72);gl.uniform3f(u.uColor1,.84,.94,.96);gl.uniform3f(u.uColor2,.157,.725,.875);
+ gl.uniform1f(u.uScale,1.5);gl.uniform1f(u.uBrightness,.85);gl.uniform3f(u.uColor1,.90,.97,.95);gl.uniform3f(u.uColor2,.32,.78,.70);
  gl.uniform1f(u.uNoiseFreq,2.5);gl.uniform1f(u.uNoiseAmp,1);gl.uniform1f(u.uBandHeight,.47);gl.uniform1f(u.uBandSpread,1.15);gl.uniform1f(u.uOctaveDecay,.1);gl.uniform1f(u.uLayerOffset,1.4);
  gl.uniform2f(u.uShift,(mx-.5)*.15,(my-.5)*.15);gl.uniform4f(u.uCursor,mx*canvas.width/canvas.height,my,inside?.35:0,0);gl.uniform4fv(u.uPulses,pulses);
  gl.uniform1f(u.uSpectrum,.22);gl.uniform1f(u.uTilt,-.12);gl.uniform3f(u.uIntro,1,1,1);gl.uniform1f(u.uLightMode,0);gl.uniform1f(u.uOpacity,profile.strength);
@@ -228,15 +224,14 @@ function frame(now){raf=0;if(!shouldAnimate()){last=0;return;}const interval=pro
  if(!last||now-last>=interval-1){const dt=last?Math.min(.10,(now-last)/1000):0;last=now;flow+=dt*.35;const f=1-Math.exp(-dt*4);mx+=((inside?px:.5)-mx)*f;my+=((inside?py:.5)-my)*f;draw();}
  schedule();
 }
-function refresh(){stop();if(staticOnly()){canvas.hidden=true;button.hidden=true;return;}initialize();if(ready){canvas.hidden=false;button.hidden=false;syncButton();if(!document.hidden){resize();draw();schedule();}}}
-button.addEventListener('click',()=>{paused=!paused;try{localStorage.setItem('bpg44-aurora-paused',paused?'1':'0');}catch{}syncButton();if(paused)stop();else schedule();});
-window.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||paused||staticOnly())return;px=e.clientX/Math.max(1,innerWidth);py=1-e.clientY/Math.max(1,innerHeight);inside=true;},{passive:true});
+function refresh(){stop();if(staticOnly()){canvas.hidden=true;return;}initialize();if(ready){canvas.hidden=false;if(!document.hidden){resize();draw();schedule();}}}
+window.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||staticOnly())return;px=e.clientX/Math.max(1,innerWidth);py=1-e.clientY/Math.max(1,innerHeight);inside=true;},{passive:true});
 document.documentElement.addEventListener('pointerleave',()=>{inside=false;});
 window.addEventListener('resize',()=>{if(ready&&!staticOnly()){resize();draw();}},{passive:true});
 for(const q of [reduced,mobile]){if(q.addEventListener)q.addEventListener('change',refresh);else q.addListener(refresh);}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else schedule();});
-canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();stop();ready=false;canvas.hidden=true;button.hidden=true;});
+canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();stop();ready=false;canvas.hidden=true;});
 canvas.addEventListener('webglcontextrestored',()=>{program=null;vao=null;u={};failed=false;refresh();});
 window.addEventListener('pagehide',stop);window.addEventListener('pageshow',refresh);
-syncButton();refresh();
+refresh();
 })();
