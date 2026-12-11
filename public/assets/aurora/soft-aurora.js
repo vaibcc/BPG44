@@ -185,8 +185,7 @@ void main() {
 const body=document.body;if(!body||document.getElementById('bpg-aurora'))return;
 const layer=document.createElement('div');layer.id='bpg-aurora';layer.setAttribute('aria-hidden','true');
 const canvas=document.createElement('canvas');canvas.hidden=true;layer.append(canvas);body.prepend(layer);body.classList.add('has-aurora');
-const profile={strength:.86,scene:body.classList.contains('bpg-experience')||body.classList.contains('shop-page')};
-body.style.setProperty('--aurora-strength',String(profile.strength));
+const profile={strength:1,scene:body.classList.contains('bpg-experience')||body.classList.contains('shop-page')};
 const reduced=matchMedia('(prefers-reduced-motion: reduce)'),mobile=matchMedia('(max-width:760px)');
 let gl=null,program=null,vao=null,u={},raf=0,last=0,flow=0.8,failed=false,ready=false,px=.5,py=.5,mx=.5,my=.5,inside=false;
 function stop(){if(raf)cancelAnimationFrame(raf);raf=0;last=0;}
