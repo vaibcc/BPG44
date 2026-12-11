@@ -1,0 +1,45 @@
+/* BPG44 canonical visual identity, derived from homepage. */
+body.bpg-inner{--ink:#07191e;--cyan:#aee6dd;--blue:#12675e;--paper:#f4f4ef;--line:#d8dfd9;--muted:#435b59;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.bpg-inner main{padding-top:100px;min-height:60vh}
+.bpg-inner .top{position:fixed;inset:16px 0 auto;background:transparent;border:0;backdrop-filter:none;pointer-events:none}
+.bpg-inner .top .nav{pointer-events:auto;position:relative;width:min(1120px,calc(100% - 32px));height:64px;padding:0 22px;background:#07191eea;backdrop-filter:blur(16px);border:1px solid #aee6dd40;border-radius:48px;color:var(--paper);box-shadow:0 14px 40px #0004}
+.bpg-inner .nav .brand,.bpg-inner .nav nav a,.bpg-inner .nav .menu{color:var(--paper)}
+.bpg-inner .nav .brand-small{color:var(--cyan)}
+.bpg-inner .nav .brand img{width:42px;height:42px;border-radius:50%;background:white}
+.bpg-inner .nav nav a[aria-current="page"]{color:var(--cyan);text-decoration:underline;text-underline-offset:5px}
+.bpg-inner .button,.bpg-inner .nav-cta{background:var(--cyan);color:var(--ink);border-radius:999px}
+.bpg-inner .menu{background:transparent;border:1px solid #aee6dd55;border-radius:999px}
+.bpg-inner h1,.bpg-inner h2{font-weight:650;letter-spacing:-.055em}
+.bpg-inner .page-title{font-size:clamp(46px,7vw,86px);overflow-wrap:anywhere}
+.bpg-inner main>.section{padding-block:clamp(48px,7vw,90px)}
+.bpg-inner .section-head p,.bpg-inner .lead,.bpg-inner .kicker,.bpg-inner .text-link,.bpg-inner #count,.bpg-inner .note{color:var(--cyan)}
+.bpg-inner .article .body p{color:#e4ece8}
+.bpg-inner .article-img{border-radius:18px}
+.bpg-inner .panel,.bpg-inner .story,.bpg-inner .pack,.bpg-inner .membership-card,.bpg-inner .membership-faq,.bpg-inner .ed-step{background:var(--paper);color:var(--ink);border-radius:18px;border:1px solid #aee6dd36;overflow:hidden}
+.bpg-inner :is(.panel,.story,.pack,.membership-card,.membership-faq,.ed-step) :is(.kicker,.text-link,.note,.lead){color:#12675e}
+.bpg-inner .membership-card:nth-child(3){background:#123a38;color:#fff}
+.bpg-inner .membership-card:nth-child(3) .membership-number{color:var(--cyan)}
+.bpg-inner .membership-card:nth-child(3) .membership-price span{color:#d9ebe7}
+.bpg-inner .membership-action{border-radius:999px;background:#d4ede6;color:#124c44}
+.bpg-inner .membership-card:nth-child(3) .membership-action{background:var(--cyan);color:var(--ink)}
+.bpg-inner .membership-youth,.bpg-inner .news,.bpg-inner .partners{background:var(--ink);color:var(--paper)}
+.bpg-inner .membership-hero,.bpg-inner .ed-hero,.bpg-inner .ed-cta{background:radial-gradient(ellipse at 75% 30%,#225650,transparent 65%),#0b2528;color:var(--paper)}
+.bpg-inner .ed-hero .kicker,.bpg-inner .ed-cta .kicker{color:var(--cyan)}
+.bpg-inner .ed-hero .outline,.bpg-inner .outline.light{color:var(--paper);border-color:#aee6dd66;border-radius:999px}
+.bpg-inner .ed-intro p,.bpg-inner .ed-split p{color:#d3e2dd}
+.bpg-inner .filters input,.bpg-inner .filters select{border-radius:10px}
+.bpg-inner footer::after{content:"BPG44";display:block;text-align:center;font-size:clamp(75px,18vw,290px);font-weight:800;letter-spacing:-.08em;line-height:.9;color:transparent;-webkit-text-stroke:1px #aee6dd44;overflow:hidden}
+.bpg-inner .skip:focus{color:#07191e;position:fixed}
+@media(max-width:850px){.bpg-inner .top .nav{padding-inline:14px;height:56px}}
+@media(max-width:760px){.bpg-inner .nav nav:not([hidden]){background:#07191e;border-radius:18px;top:64px;border:1px solid #aee6dd40}.bpg-inner main{padding-top:88px}}
+/* High-contrast season review: independent of surrounding dark theme. */
+.bpg-experience .season-review{background:#123a38;color:#f4f4ef;border:1px solid #aee6dd55;border-radius:22px;padding:clamp(22px,4vw,42px);display:grid;grid-template-columns:1fr;gap:22px;margin-top:34px}
+.bpg-experience .season-review .kicker{color:#aee6dd}
+.bpg-experience .season-review h3{color:#f4f4ef;font-size:clamp(27px,4vw,42px);line-height:1.13;font-weight:650;margin:8px 0 0}
+.bpg-experience .season-review .review-stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0}
+.bpg-experience .season-review .review-stats div{padding:18px;background:#07191e80;border:1px solid #aee6dd30;border-radius:14px}
+.bpg-experience .season-review .review-stats strong{color:#aee6dd;font-size:clamp(25px,3vw,40px);font-variant-numeric:tabular-nums;line-height:1.15}
+.bpg-experience .season-review .review-stats span{color:#e3efea;font-size:13px;line-height:1.5;margin-top:8px}
+.bpg-experience .season-review .season-note{color:#e3efea;font-size:15px;line-height:1.7;border-top:1px solid #aee6dd35;padding-top:18px}
+.bpg-experience .season-review .season-note strong{color:#fff}
+@media(max-width:760px){.bpg-experience .season-review .review-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
