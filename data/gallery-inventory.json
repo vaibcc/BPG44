@@ -72,5 +72,97 @@
       "source": "https://billard-presquile-guerande.fr/les-feminines/"
     }
   ],
-  "notes": "Les 13 originaux ne sont pas accessibles en octets dans cette conversation. Ne pas les remplacer par des images supposées correspondantes. Conserver noms et crédits originaux lors de leur import. Les six références initiales proviennent des pages déjà présentes dans le dépôt ; disponibilité distante non vérifiée. Avant publication officielle, confirmer droits, crédit et archivage local. Deux références photographiques supplémentaires relevées dans la rubrique Les féminines du site d’origine ; fichiers distants non vérifiés et non archivés. Le SVG décoratif répété a été exclu."
+  "notes": "Les 13 originaux ne sont pas accessibles en octets dans cette conversation. Ne pas les remplacer par des images supposées correspondantes. Conserver noms et crédits originaux lors de leur import. Les six références initiales proviennent des pages déjà présentes dans le dépôt ; disponibilité distante non vérifiée. Avant publication officielle, confirmer droits, crédit et archivage local. Deux références photographiques supplémentaires relevées dans la rubrique Les féminines du site d’origine ; fichiers distants non vérifiés et non archivés. Le SVG décoratif répété a été exclu. Les 18 photographies issues du dépôt d’équipe ont été copiées localement. Les libellés de provenance et filtres ont été supprimés de l’affichage public, les mentions intégrées aux images sont conservées. Les 12 nouveaux fichiers transmis dans la conversation restent à transférer ; le manifeste uploads.json permet leur ajout sans modification du HTML. Confirmer les droits de diffusion et les crédits obligatoires avant publication officielle.",
+  "repositoryCopies": [
+    {
+      "file": "public/assets/gallery/jeu-au-club.webp",
+      "sha": "bbf36996297b0e362296338371fd82ae8b38b74c",
+      "caption": "Un moment de jeu au club"
+    },
+    {
+      "file": "public/assets/gallery/concentration-au-tapis.webp",
+      "sha": "2f8fc3c1d35bd266efc2612f9c0878d4c44eadc4",
+      "caption": "Concentration avant le coup"
+    },
+    {
+      "file": "public/assets/gallery/coup-en-competition.webp",
+      "sha": "325524ee54da63413121a969869a7c0db6ee574f",
+      "caption": "Un joueur en compétition"
+    },
+    {
+      "file": "public/assets/gallery/visee-de-profil.webp",
+      "sha": "a034fe38a6436acc44ae38db371c4ad9372ed66f",
+      "caption": "Préparation d’un coup"
+    },
+    {
+      "file": "public/assets/gallery/salle-du-club.webp",
+      "sha": "b10427c0d47fdcb31d2504ca6941746db3fc59c6",
+      "caption": "Dans la salle de billard"
+    },
+    {
+      "file": "public/assets/gallery/placement-au-tapis.webp",
+      "sha": "5df3a6b5b8320a1e4ec3e53844d3b49c2ecbb68b",
+      "caption": "Placement au tapis"
+    },
+    {
+      "file": "public/assets/gallery/visee-face.webp",
+      "sha": "4f1d74d94d5f7ebffc657f38e12849e52fe9018d",
+      "caption": "Précision et concentration"
+    },
+    {
+      "file": "public/assets/gallery/equipe-au-club.webp",
+      "sha": "0b643952fb0fa6b4e5c021139c4926f947323d49",
+      "caption": "Les joueurs autour de la table"
+    },
+    {
+      "file": "public/assets/gallery/joueur-en-action.webp",
+      "sha": "189389f6ef1e1c5085e62c853a5be7f47d53852d",
+      "caption": "Un joueur en action"
+    },
+    {
+      "file": "public/assets/gallery/rencontre-2026-11-21-1.jpeg",
+      "sha": "453ec0cd043b7041cd12b3c96e0eef1d6aaf62ee",
+      "caption": "Joueurs en action"
+    },
+    {
+      "file": "public/assets/gallery/rencontre-2026-11-21-2.jpeg",
+      "sha": "fe024cb3f446daad8f3d0312216abce4e900ec45",
+      "caption": "Un joueur au tapis bleu"
+    },
+    {
+      "file": "public/assets/gallery/moment-de-jeu.jpeg",
+      "sha": "c5d0b3ce396bc03afea4015d4ecb99254ecb4e65",
+      "caption": "Le billard en images"
+    },
+    {
+      "file": "public/assets/gallery/photo-club-01.jpg",
+      "sha": "3c3ca336986456d3636e6e275700395b3d99c05c",
+      "caption": "La vie du club"
+    },
+    {
+      "file": "public/assets/gallery/photo-club-02.jpg",
+      "sha": "27207e2fdbb2ab5face4a93533f3034e2daee6ca",
+      "caption": "Les joueurs du club"
+    },
+    {
+      "file": "public/assets/gallery/photo-club-03.jpg",
+      "sha": "1ac4894df0e10e67ae6137f7b38dbaaddccd8dcf",
+      "caption": "Un moment partagé"
+    },
+    {
+      "file": "public/assets/gallery/evenement-2026-09-22.jpg",
+      "sha": "1264a1dfa8b2aba72f6e9a09e0700213f8f4add5",
+      "caption": "Une rencontre de billard"
+    },
+    {
+      "file": "public/assets/gallery/tournoi-loisirs-demi-finale.jpg",
+      "sha": "1c4fad2e0c8ff953349c50edecf5d8cf6849b178",
+      "caption": "Tournoi loisir : demi-finale"
+    },
+    {
+      "file": "public/assets/gallery/tournoi-loisirs-finale.jpg",
+      "sha": "064ed6df4d905b7458277547d81d49a2a4fc8b21",
+      "caption": "Tournoi loisir : finale"
+    }
+  ]
 }
