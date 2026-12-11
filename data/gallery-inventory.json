@@ -1,0 +1,62 @@
+{
+  "status": "partial",
+  "source": "Inventaire du projet BPG44 du 11 décembre 2026",
+  "originalsPending": [
+    "harev2.webp",
+    "arthur1.webp",
+    "resultrts 1.webp",
+    "seb ramier.webp",
+    "tournoi 3d.webp",
+    "club ecole.webp",
+    "partick.webp",
+    "guerande matches.webp",
+    "guerande 4 team.webp",
+    "guerande 5 team.webp",
+    "eddy mahe.webp",
+    "angelique.webp",
+    "tournoi 30 vendredi 2.webp"
+  ],
+  "excludedDuplicates": [
+    "tournoi 3d(1).webp",
+    "harev2(1).webp"
+  ],
+  "initialGallery": [
+    {
+      "src": "https://billard-presquile-guerande.fr/wp-content/uploads/2026/11/2026-11-25-Ecole-3.jpeg",
+      "alt": "Séance de l’école de billard",
+      "category": "École",
+      "caption": "L’école de billard"
+    },
+    {
+      "src": "https://billard-presquile-guerande.fr/wp-content/uploads/2024/10/IMG_6180-scaled-1-1024x768.jpg",
+      "alt": "Joueurs autour des tables de billard",
+      "category": "Vie du club",
+      "caption": "La vie du club"
+    },
+    {
+      "src": "https://billard-presquile-guerande.fr/wp-content/uploads/2026/11/2026-11-08-1-1024x765.jpg",
+      "alt": "Photographie publiée par le club à l’occasion du résultat de Hervé Gavlak",
+      "category": "Compétitions",
+      "caption": "Hervé Gavlak — actualité du 8 novembre 2026"
+    },
+    {
+      "src": "https://billard-presquile-guerande.fr/wp-content/uploads/2026/10/2026-10-11-Sebastien-RAMIER-a-remporte-hier-le-Tournoi-National-Master-150x150.jpg",
+      "alt": "Photographie publiée par le club à l’occasion du résultat de Sébastien Ramier",
+      "category": "Compétitions",
+      "caption": "Sébastien Ramier — National Master"
+    },
+    {
+      "src": "https://billard-presquile-guerande.fr/wp-content/uploads/2026/05/2026-04-30-1024x664.jpeg",
+      "alt": "Partie de billard sur un tapis bleu",
+      "category": "Vie du club",
+      "caption": "Le Blackball"
+    },
+    {
+      "src": "https://billard-presquile-guerande.fr/wp-content/uploads/2026/09/2026-09-01-1-768x1024.jpg",
+      "alt": "Photographie de la vie du club",
+      "category": "Vie du club",
+      "caption": "Le billard au féminin"
+    }
+  ],
+  "notes": "Les 13 originaux ne sont pas accessibles en octets dans cette conversation. Ne pas les remplacer par des images supposées correspondantes. Conserver noms et crédits originaux lors de leur import. Les six références initiales proviennent des pages déjà présentes dans le dépôt ; disponibilité distante non vérifiée. Avant publication officielle, confirmer droits, crédit et archivage local."
+}
