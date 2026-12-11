@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "regles-blackball",
+    "discipline": "Blackball",
+    "title": "Les règles du Blackball",
+    "desc": "Casse, choix des couleurs, coup légal, fautes et bille noire : les règles essentielles du billard anglais.",
+    "image": "https://billard-presquile-guerande.fr/wp-content/uploads/2026/05/2026-04-30-1024x664.jpeg",
+    "alt": "Table de Blackball à tapis bleu",
+    "sections": [
+      [
+        "Le matériel et le but du jeu",
+        "Deux joueurs partagent une bille de choc blanche. Les quinze billes de but comprennent deux groupes de sept (rouges et jaunes) et la noire. Pour gagner, il faut terminer son groupe puis empocher la noire régulièrement."
+      ],
+      [
+        "La casse et la table ouverte",
+        "Le premier coup disperse le triangle depuis la zone de départ. Dans le règlement international Blackball présenté par l’AFEBAS, la casse ne fixe pas à elle seule les groupes. Une empoche régulière sur table ouverte permet ensuite d’attribuer un groupe ; les combinaisons mixtes et les tirs libres font l’objet de dispositions particulières."
+      ],
+      [
+        "Le coup régulier",
+        "Une fois les groupes établis, la blanche doit rencontrer d’abord une bille autorisée. Une empoche régulière permet de poursuivre la visite. À défaut d’empoche, une bille doit généralement atteindre une bande après le contact, sous réserve des exceptions prévues par le règlement, notamment en situation de snook total."
+      ],
+      [
+        "Les fautes et leur sanction",
+        "Empocher la blanche, toucher d’abord une bille non autorisée, déplacer une bille avec un vêtement ou jouer avant l’arrêt complet des billes constituent des exemples de fautes. Dans le référentiel international Blackball, l’adversaire bénéficie d’un tir libre suivi d’une visite ; la blanche peut être reprise dans la zone de départ selon les conditions applicables. Un tir libre n’est pas une autorisation de gagner en empochant prématurément la noire."
+      ],
+      [
+        "La fin de la manche",
+        "L’empoche régulière de la noire après son groupe permet de gagner. Une noire rentrée trop tôt ou accompagnée d’une faute entraîne la perte de la manche, hors cas particuliers de la casse. Ne pas confondre le Blackball avec les autres règlements du billard anglais, notamment les variantes de pool à deux visites."
+      ]
+    ],
+    "sources": [
+      [
+        "FFB – Règlements sportifs Blackball (saison 2026–2027)",
+        "https://www.ffbillard.com/pages/reglements-sportifs-blackball-95.html"
+      ],
+      [
+        "AFEBAS – Traduction du règlement Blackball WPA",
+        "https://www.afebas.org/la-regle-officielle/"
+      ],
+      [
+        "WPA – Règles internationales",
+        "https://wpapool.com/rules/"
+      ]
+    ],
+    "note": "La présentation simplifiée de la FFB et le texte international ne formulent pas toujours les mêmes détails (attribution des groupes, sanction). Pour un match fédéral, le règlement désigné par la FFB et le directeur de jeu prévaut ; vérifier ce point avant la rencontre.",
+    "edition": "001",
+    "date": "2026-12-11",
+    "series": "Règles",
+    "status": "preproduction-review",
+    "path": "public/academie/regles-blackball/index.html"
+  },
+  {
+    "slug": "reglements-ffb",
+    "discipline": "FFB",
+    "title": "Les règlements de la Fédération Française de Billard",
+    "desc": "Licence, codes sportifs, tenue, arbitrage et règles de compétition : comprendre le cadre fédéral.",
+    "image": "https://www.ffbillard.com/medias/logos/logo-haut.png",
+    "alt": "Logo de la Fédération Française de Billard",
+    "sections": [
+      [
+        "Quel règlement s’applique ?",
+        "La FFB organise les compétitions des quatre disciplines : Blackball, américain, carambole et snooker. Chaque discipline possède son propre cadre sportif. Les règlements fédéraux, les codes sportifs et les dispositions spécifiques de l’épreuve se complètent."
+      ],
+      [
+        "Licence et inscription",
+        "Pour participer à une épreuve officielle, vérifier les conditions de licence de la saison, de catégorie, de qualification et d’inscription. Le règlement particulier précise notamment les délais et les modalités d’engagement. Une adhésion au club ne suffit pas à démontrer automatiquement l’éligibilité à toutes les compétitions."
+      ],
+      [
+        "Tenue et matériel",
+        "La FFB publie des prescriptions de tenue sportive, actualisées pour la saison 2026–2027. Certaines épreuves prévoient des conditions spécifiques. Vérifier la tenue autorisée, le matériel et les éventuelles dispositions transitoires auprès de la ligue ou de l’organisateur."
+      ],
+      [
+        "Arbitrage et conduite",
+        "Respecter les décisions arbitrales et les procédures de contestation prévues. Ne pas gêner son adversaire ni modifier une situation de jeu litigieuse avant que l’officiel ait pu l’examiner. Les modalités de chronométrage et d’auto-arbitrage dépendent de la discipline et de l’épreuve."
+      ],
+      [
+        "Résultats et déroulement",
+        "Les formats des matchs, distances, compositions d’équipes, classements et sanctions sont fixés par les textes applicables. Consulter le règlement sportif de la discipline et les documents de l’épreuve plutôt que de transposer une règle d’une autre compétition."
+      ]
+    ],
+    "sources": [
+      [
+        "FFB – Statuts et règlements fédéraux",
+        "https://www.ffbillard.com/pages/statuts-et-reglements-federaux-156.html"
+      ],
+      [
+        "FFB – Tenue sportive 2026–2027",
+        "https://m.ffbillard.com/articles/tenue-sportive-2026-2027-3575.html"
+      ],
+      [
+        "FFB – Règlements sportifs Blackball",
+        "https://www.ffbillard.com/pages/reglements-sportifs-blackball-95.html"
+      ],
+      [
+        "FFB – Téléchargements américain",
+        "https://www.ffbillard.com/pages/telechargements-americain-139.html?m=1"
+      ],
+      [
+        "FFB – Règlements sportifs carambole",
+        "https://www.ffbillard.com/pages/reglements-sportifs-carambole-92.html"
+      ],
+      [
+        "FFB – Règlements sportifs snooker",
+        "https://www.ffbillard.com/pages/reglements-sportifs-snooker-93.html"
+      ]
+    ],
+    "note": "Cette fiche décrit le cadre fédéral, et non une cinquième discipline de billard. Les textes en vigueur et les dispositions de l’organisateur font foi.",
+    "edition": "002",
+    "date": "2026-12-11",
+    "series": "Règles",
+    "status": "preproduction-review",
+    "path": "public/academie/reglements-ffb/index.html"
+  },
+  {
+    "slug": "regles-snooker",
+    "discipline": "Snooker",
+    "title": "Les règles du Snooker",
+    "desc": "Les 22 billes, l’alternance rouge-couleur, le comptage des points et les fautes.",
+    "image": "assets/disciplines/snooker.webp",
+    "alt": "Illustration d’une table de snooker et de ses billes",
+    "sections": [
+      [
+        "Objectif et matériel",
+        "La table possède six poches. Les joueurs utilisent la même blanche, quinze rouges et six billes de couleur. Une manche (frame) se gagne au nombre de points, et non en empochant simplement la noire en premier."
+      ],
+      [
+        "Déroulement d’une visite",
+        "Tant qu’il reste des rouges, le joueur commence normalement par une rouge puis choisit une couleur après chaque rouge empochée. Les rouges restent dans les poches ; les couleurs sont remises sur leurs repères pendant cette phase. Le joueur continue tant qu’il marque régulièrement."
+      ],
+      [
+        "Valeur des billes",
+        "Rouge : 1 point ; jaune : 2 ; verte : 3 ; marron : 4 ; bleue : 5 ; rose : 6 ; noire : 7. Une rouge suivie d’une noire rapporte donc huit points. Après la dernière rouge et la couleur qui suit, les six couleurs sont jouées dans l’ordre croissant et ne sont normalement plus replacées."
+      ],
+      [
+        "Fautes et pénalités",
+        "Ne pas toucher la bille autorisée, empocher la blanche ou rentrer une bille interdite sont des exemples de fautes. L’adversaire reçoit des points de pénalité, généralement de quatre à sept selon les billes concernées. Le règlement prévoit des situations particulières de bille libre et de faute et manque, dont l’arbitre détermine l’application."
+      ],
+      [
+        "Fin de manche",
+        "Le joueur au meilleur total remporte la manche. En cas d’égalité à la fin, une noire replacée départage les joueurs selon les règles officielles. La possibilité de concéder une manche et les conditions du dernier coup sont également encadrées."
+      ]
+    ],
+    "sources": [
+      [
+        "FFB – Discipline snooker",
+        "https://www.ffbillard.com/pages/discipline-snooker-53.html"
+      ],
+      [
+        "FFB – Règlements sportifs snooker",
+        "https://www.ffbillard.com/pages/reglements-sportifs-snooker-93.html"
+      ],
+      [
+        "WPBSA – Règles officielles du snooker",
+        "https://www.wpbsa.com/rules/"
+      ]
+    ],
+    "note": "Le format classique à quinze rouges est présenté ici. Les variantes à six rouges, le shootout et les autres formats peuvent avoir des prescriptions spécifiques.",
+    "edition": "003",
+    "date": "2026-12-11",
+    "series": "Règles",
+    "status": "preproduction-review",
+    "path": "public/academie/regles-snooker/index.html"
+  },
+  {
+    "slug": "regles-billard-americain",
+    "discipline": "Billard américain",
+    "title": "Les règles du billard américain",
+    "desc": "Comprendre les quatre modes fédéraux : jeu de la 8, de la 9, de la 10 et 14/1 continu.",
+    "image": "assets/disciplines/pool.webp",
+    "alt": "Illustration de billes numérotées de billard américain",
+    "sections": [
+      [
+        "Les quatre modes de jeu",
+        "Le billard américain se pratique sur une table à six poches avec une blanche et des billes numérotées. Selon le mode choisi, il faut terminer un groupe, empocher une bille cible ou atteindre un total de points. Ne pas mélanger les règles des quatre modes."
+      ],
+      [
+        "Le jeu de la 8",
+        "Avec quinze billes numérotées, les groupes sont les pleines (1 à 7) et les cerclées (9 à 15). Après attribution des groupes, le joueur touche d’abord une bille de son groupe. Il doit les empocher toutes avant de rentrer régulièrement la 8 dans la poche annoncée. Les règles de casse et de noire empochée à la casse constituent des exceptions."
+      ],
+      [
+        "Le jeu de la 9",
+        "Neuf billes sont utilisées. La blanche doit d’abord rencontrer le plus petit numéro restant. Il est possible de rentrer une autre bille sur une combinaison régulière. L’empoche légale de la 9 termine la manche sous réserve des règles particulières de casse."
+      ],
+      [
+        "Le jeu de la 10",
+        "Dix billes numérotées sont utilisées. Comme au jeu de la 9, le premier contact est imposé par le plus petit numéro en jeu. Le mode prévoit des règles d’annonce de bille et de poche ; l’empoche de la 10 doit répondre aux conditions du règlement. Vérifier notamment le traitement de la 10 rentrée prématurément et du push-out."
+      ],
+      [
+        "Le 14/1 continu",
+        "Les quinze billes peuvent être jouées sans ordre numérique imposé, en annonçant l’empoche. Chaque bille régulièrement empochée rapporte un point. Après quatorze empoches, les billes sont regroupées pour prolonger la série selon les règles de replacement. Le match se joue jusqu’à la distance fixée."
+      ],
+      [
+        "Les fautes",
+        "Rentrer la blanche, ne pas toucher d’abord une bille autorisée ou effectuer un double contact peuvent être sanctionnés. Dans les jeux de la 8, de la 9 et de la 10, une faute ordinaire entraîne généralement une bille en main sur la table pour l’adversaire. Le 14/1 utilise un système de pénalités et de reprise distinct."
+      ]
+    ],
+    "sources": [
+      [
+        "FFB – Principes de jeu",
+        "https://www.ffbillard.com/pages/principes-de-jeu-15.html?m=1"
+      ],
+      [
+        "FFB – Jeu de la 10",
+        "https://www.ffbillard.com/pages/americain-jeu-de-la-10-42.html?m=1"
+      ],
+      [
+        "FFB – Téléchargements américain, code sportif 2026–2027",
+        "https://www.ffbillard.com/pages/telechargements-americain-139.html?m=1"
+      ],
+      [
+        "WPA – Règles internationales",
+        "https://wpapool.com/rules/"
+      ]
+    ],
+    "note": "Les détails de la casse, du push-out, des annonces, des pénalités et des billes replacées doivent être lus dans le règlement du mode de jeu en vigueur.",
+    "edition": "004",
+    "date": "2026-12-11",
+    "series": "Règles",
+    "status": "preproduction-review",
+    "path": "public/academie/regles-billard-americain/index.html"
+  },
+  {
+    "slug": "regles-carambole",
+    "discipline": "Billard français",
+    "title": "Les règles du billard français (carambole)",
+    "desc": "Partie libre, cadre, une bande, trois bandes et autres spécialités du billard sans poches.",
+    "image": "assets/disciplines/billard-francais.webp",
+    "alt": "Illustration d’un billard français sans poches avec trois billes",
+    "sections": [
+      [
+        "La table et le but",
+        "Le carambole classique se joue sur une table sans poches. Chaque joueur possède sa propre bille de choc, généralement blanche ou jaune, et une troisième bille est rouge. Le but est de mettre sa bille en contact avec les deux autres pour réussir un carambolage régulier."
+      ],
+      [
+        "La partie libre et les cadres",
+        "À la libre, le carambolage peut être direct ou effectué par les bandes, sous réserve des restrictions réglementaires de zones. Les jeux de cadre divisent la surface en espaces délimités et imposent des restrictions sur les points réalisés lorsque les billes sont dans certaines zones."
+      ],
+      [
+        "Une bande et trois bandes",
+        "À la bande, la bille de choc doit rencontrer au moins une bande avant le contact avec la deuxième bille objet. Au trois bandes, elle doit totaliser au moins trois contacts avec les bandes avant ce dernier contact. Il n’est pas nécessaire que les trois contacts concernent trois bandes différentes."
+      ],
+      [
+        "Points, reprise et fautes",
+        "Dans les jeux de série classiques, chaque point valable permet de poursuivre la reprise. Un échec ou une faute rend la main. Jouer la bille de l’adversaire, déplacer involontairement une bille avec la queue ou jouer avant l’immobilisation complète des billes sont des exemples d’irrégularités. Les conditions de reprise, d’égalisation et de victoire dépendent du format."
+      ],
+      [
+        "Les autres spécialités",
+        "Le billard artistique, le 5-quilles et le jeu à quatre billes possèdent des règles propres. Ils ne doivent pas être joués en appliquant mécaniquement le comptage de la partie libre ou du trois bandes. La quatrième bille peut faciliter l’apprentissage de la discipline."
+      ]
+    ],
+    "sources": [
+      [
+        "FFB – Le billard français",
+        "https://www.ffbillard.com/pages/le-billard-francais-52.html"
+      ],
+      [
+        "FFB – Règlements sportifs carambole",
+        "https://www.ffbillard.com/pages/reglements-sportifs-carambole-92.html"
+      ],
+      [
+        "FFB – Règles simplifiées",
+        "https://ffbillard.com/pages/regles-simplifiees-213.html"
+      ]
+    ],
+    "note": "Cette fiche présente les principes des jeux de série et signale les autres spécialités. Les règles de chaque catégorie et la distance du match sont à vérifier dans le code sportif.",
+    "edition": "005",
+    "date": "2026-12-11",
+    "series": "Règles",
+    "status": "preproduction-review",
+    "path": "public/academie/regles-carambole/index.html"
+  }
+]
