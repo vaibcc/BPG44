@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Billard Presqu’île Guérande — Aperçu éditorial</title>
+<style>
+@font-face{font-family:Inter;src:url('https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2') format('woff2');font-style:normal;font-weight:400 800;font-display:swap;unicode-range:U+0000-00FF,U+0152-0153,U+2000-206F;}
+:root{--ink:#07191e;--cyan:#aee6dd;--blue:#12675e;--paper:#f4f4ef;--line:#d8dfd9;--muted:#435b59;--white:#fff;--ease:cubic-bezier(.16,1,.3,1);color:var(--ink);background:var(--paper);font:16px/1.5 Inter,Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}body{margin:0}a{color:inherit;text-decoration:none}a,button{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:5px}button{font:inherit;color:inherit}img{display:block;width:100%;height:auto}h1,h2,h3,p,figure{margin:0}h1,h2,h3{letter-spacing:-.065em;line-height:.96}section[id]{scroll-margin-top:82px}.wrap{width:min(1360px,calc(100% - 112px));margin-inline:auto}.label{font:600 .75rem/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.11em}.skip{position:fixed;top:.7rem;left:.7rem;z-index:20;background:var(--white);padding:.6rem;transform:translateY(-200%)}.skip:focus{transform:none}
+.top{position:sticky;z-index:10;top:0;background:#fbfbf7f5;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;gap:.7rem;align-items:center;font-size:.95rem;font-weight:800;line-height:1.04}.brand img{width:42px;height:42px}.brand small{display:block;color:var(--blue);letter-spacing:.06em;margin-top:.25em}.nav-links{display:flex;gap:clamp(16px,2.7vw,46px);align-items:center}.nav-links a,.quiet{transition:color .6s var(--ease)}.nav-links a:hover,.quiet:hover{color:var(--blue)}.menu{display:none;border:1px solid var(--line);background:transparent;padding:.55rem .7rem}.menu span{display:inline-block;margin-left:.5rem}.button{display:inline-flex;align-items:center;gap:1.25rem;background:var(--ink);color:var(--white);border:1px solid var(--ink);padding:.72rem 1rem;transition:background .65s var(--ease),color .65s var(--ease),border-color .65s var(--ease)}.button:hover{background:var(--blue);border-color:var(--blue)}.quiet{border-bottom:1px solid var(--line);display:inline-flex;gap:.7rem;padding:.65rem 0}
+.hero{min-height: min(950px, calc(100svh - 70px));display:flex;flex-direction:column;justify-content:space-between;position:relative;padding-top:clamp(80px,11vh,140px);overflow:clip}.hero-copy{position:relative;z-index:4;pointer-events:none}.hero-copy a{pointer-events:auto}.hero-copy .label{color:var(--blue);margin-bottom:22px}.hero h1{font-size:clamp(65px,9vw,152px);max-width:70%;font-weight:750}.hero h1 em,.feature h2 em{font-family:Georgia,serif;font-weight:400;color:var(--blue);letter-spacing:-.07em}.reveal{display:block;overflow:hidden;padding:.05em .07em .12em 0;margin-top:-.04em}.reveal>span{display:block}.motion .reveal>span{animation:rise 1s var(--ease) both}.motion .reveal:nth-child(2)>span{animation-delay:.11s}@keyframes rise{from{transform:translateY(105%)}to{transform:translateY(0)}}
+.lede{color:var(--muted);max-width:32rem;font-size:clamp(1rem,1.35vw,1.24rem);margin-block:1.25rem 1.65rem}.actions{display:flex;gap:1.25rem;flex-wrap:wrap;align-items:center}.hero-base{position:relative;z-index:2;margin-top:55px;pointer-events:none}.specimen{display:flex;justify-content:space-between;gap:.6rem;border-top:1px solid var(--line);padding:.8rem 0;color:var(--blue)}.wordmark{display:flex;justify-content:space-between;gap:.15em;font-size:clamp(34px,9vw,145px);line-height:.86;letter-spacing:-.075em;font-weight:800;color:var(--ink);padding-top:.23em;white-space:nowrap;transform:translateY(.16em)}
+.ball{--size:clamp(170px,30vw,460px);position:absolute;z-index:3;top:46%;left:76%;width:var(--size);aspect-ratio:1;border:0;padding:0;background:none;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}.motion .ball{position:fixed;top:0;left:0;will-change:transform}.sphere{display:block;position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 30% 23%,#fff 4%,#fff 22%,#edeee8 46%,#bcc7be 67%,#657974 88%,#2d4d47 100%);box-shadow:14px 28px 54px #07191e46,inset 0 0 1px #fff;transition:scale .7s var(--ease),box-shadow .65s var(--ease)}.dot{position:absolute;background:radial-gradient(circle at 37% 30%,#e64844,#a51119 74%,#76131d);width:12%;aspect-ratio:1;top:var(--y);left:var(--x);border-radius:50%;transform:translate(-50%,-50%) rotate(var(--angle,0deg)) scaleX(var(--depth,1));pointer-events:none}
+.ribbon{position:relative;z-index:1;background:var(--ink);color:var(--cyan);padding-block:.6rem;overflow:hidden}.track{display:flex;width:max-content;gap:2.6rem;animation:marquee 30s linear infinite;animation-play-state:paused}.motion .track{animation-play-state:running}.ribbon:hover .track,.ribbon:focus-within .track,.ribbon.paused .track{animation-play-state:paused}.ribbon-group{display:flex;gap:2.6rem;align-items:center;white-space:nowrap}.ribbon-group span::before{content:"◆";margin-right:2.6rem;font-size:.65em}.pause{position:absolute;right:0;top:0;height:100%;padding:0 12px;border:0;border-left:1px solid var(--muted);background:var(--ink);color:var(--cyan);display:none;font-size:.75rem}.motion .pause{display:block}@keyframes marquee{to{transform:translateX(calc(-50% - 1.3rem))}}
+.feature{width:min(1360px,calc(100% - 112px));margin-inline:auto;padding-block:clamp(62px,10vw,148px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,104px);border-bottom:1px solid var(--line)}.feature .label,.cards-heading .label{color:var(--blue);margin-bottom:1rem}.feature h2,.cards h2{font-size:clamp(40px,6vw,100px)}.feature p:not(.label){color:var(--muted);margin-top:1.15rem;max-width:34ch}.demo{border:1px solid var(--line);padding:clamp(12px,2.3vw,30px);position:relative;z-index:4;background:var(--paper)}.variants{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}.variants button{display:none;border:1px solid var(--line);background:none;padding:.35rem .65rem;cursor:pointer;transition:background .6s var(--ease),border-color .6s var(--ease)}.ready .variants button{display:block}.variants button[aria-pressed=true]{background:var(--cyan);border-color:var(--blue)}.demo svg{display:block;width:100%;height:auto;color:var(--blue)}#trace{transition:stroke-dashoffset 1.8s var(--ease)}.facts{display:flex;justify-content:space-between;gap:.55rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:.7rem;margin-top:1rem;color:var(--muted)}
+.cards{padding-block:clamp(62px,8vw,130px)}.cards-heading{margin-bottom:2rem}.grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,42px)}.card{display:block}.card-image{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--line)}.card img{width:100%;height:100%;object-fit:cover;filter:saturate(.6);transition:transform .7s var(--ease),filter .7s var(--ease)}.card:is(:hover,:focus-visible) img{transform:scale(1.05);filter:saturate(1)}.arrow{position:absolute;right:1rem;top:1rem;background:var(--cyan);padding:.4rem .8rem;font-size:1.5rem;transition:transform .7s var(--ease)}.card:hover .arrow{transform:translate(3px,-3px)}.caption{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:1rem 0;border-bottom:1px solid var(--line)}.caption h3{font-size:clamp(23px,3.2vw,40px)}.caption .label{color:var(--muted)}
+footer{color:var(--white);background:var(--ink);padding:58px 0 24px}footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}footer h2{font-size:clamp(32px,5vw,70px)}footer p,footer .label{color:var(--cyan);margin-top:.7rem}footer a{display:block;width:fit-content;margin-top:.45rem}footer a:hover{text-decoration:underline}.legal{grid-column:1/-1;border-top:1px solid #ffffff26;padding-top:1rem;font-size:.84rem}.legal a{display:inline}
+@media(max-width:850px){.wrap,.feature{width:calc(100% - 52px)}.nav-links{gap:14px}.hero h1{max-width:75%}.hero{padding-top:75px}.ball{--size:clamp(145px,33vw,320px)}}
+@media(max-width:620px){.wrap,.feature{width:calc(100% - 36px)}.nav{min-height:62px}.ready .menu{display:block}.nav-links{flex-wrap:wrap;gap:.65rem}.ready .nav-links{display:none;position:absolute;inset:100% 0 auto;padding:1.1rem 18px;background:var(--paper);border-bottom:1px solid var(--line)}.ready .nav-links.open{display:flex}.hero{min-height:720px;padding-top:54px}.hero h1{max-width:100%;font-size:clamp(57px,13vw,78px)}.hero-copy .label{margin-bottom:14px}.hero .lede{max-width:27ch}.hero-base{margin-top:185px}.ball{top:73%;left:68%;--size:clamp(135px,44vw,210px)}.specimen{font-size:.59rem}.feature,.grid{grid-template-columns:1fr}.feature{gap:28px}.caption{padding:.75rem 0 1rem}.cards{padding-top:55px}footer .wrap{grid-template-columns:1fr 1fr;gap:24px}footer .footer-brand{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="#contenu"><img src="https://billard-presquile-guerande.fr/wp-content/uploads/2026/10/Logo-BPG-Polo-fond-blanc-1-edited-3-150x150.png" alt="" width="42" height="42"><span>Billard Presqu’île<small>GUÉRANDE</small></span></a>
+<button class="menu label" type="button" aria-expanded="false" aria-controls="navigation">Menu<span aria-hidden="true">+</span></button>
+<nav id="navigation" class="nav-links label" aria-label="Navigation principale"><a href="#club">Le club</a><a href="#demo">Trajectoires</a><a href="../blog/">Actualités</a><a href="../competitions/">Agenda</a></nav>
+</div></header>
+<main id="contenu">
+<section class="hero" aria-labelledby="titre">
+<div class="wrap hero-copy"><p class="label">Guérande · Club affilié à la FFB</p>
+<h1 id="titre"><span class="reveal"><span>À vous</span></span><span class="reveal"><span><em>de jouer.</em></span></span></h1>
+<p class="lede">Du premier coup de queue à la compétition, découvrez le billard sur la presqu’île guérandaise.</p>
+<div class="actions"><a class="button" href="#club">Découvrir le club <span aria-hidden="true"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M3 3l6 6 M4 9h5V4"/></svg></span></a><a class="quiet" href="../competitions/">Agenda et résultats <span aria-hidden="true"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M3 9 9 3 M4 3h5v5"/></svg></span></a></div>
+</div>
+<div class="ball" aria-hidden="true"><span class="sphere" aria-hidden="true"><i class="dot" style="--x:30%;--y:32%"></i><i class="dot" style="--x:66%;--y:25%"></i><i class="dot" style="--x:46%;--y:62%"></i><i class="dot" style="--x:74%;--y:65%"></i><i class="dot" style="--x:21%;--y:62%"></i><i class="dot" style="--x:52%;--y:86%"></i></span></div>
+<div class="wrap hero-base"><div class="specimen label"><span>Blackball</span><span>Billard américain</span><span>Billard français</span><span>Snooker</span></div><div class="wordmark" aria-hidden="true"><span>G</span><span>U</span><span>É</span><span>R</span><span>A</span><span>N</span><span>D</span><span>E</span></div></div>
+</section>
+<div class="ribbon"><div class="track" aria-hidden="true"><div class="ribbon-group label"><span>Blackball</span><span>Billard américain</span><span>Billard français</span><span>Snooker</span><span>École de billard</span><span>Compétition</span></div><div class="ribbon-group label"><span>Blackball</span><span>Billard américain</span><span>Billard français</span><span>Snooker</span><span>École de billard</span><span>Compétition</span></div></div><button class="pause" type="button" aria-label="Mettre le défilement en pause" aria-pressed="false">Pause</button></div>
+<section class="feature" id="demo">
+<div><p class="label">Le geste</p><h2>Lire <em>la table.</em></h2><p>Choisissez un coup pour visualiser le trajet de la bille. Ces schémas illustrent le principe de chaque trajectoire.</p></div>
+<div class="demo"><div class="variants" role="group" aria-label="Trajectoire"><button type="button" aria-pressed="true" data-shot="direct">Direct</button><button type="button" aria-pressed="false" data-shot="bank">Une bande</button><button type="button" aria-pressed="false" data-shot="double">Deux bandes</button></div>
+<svg viewBox="0 0 400 208" role="img" aria-labelledby="table-title"><title id="table-title">Schéma de trajectoire sur une table de billard</title><rect x="17" y="16" width="366" height="176" rx="4" fill="none" stroke="currentColor"/><path id="trace" d="M66 158 L339 62" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="66" cy="158" r="7" fill="#fff" stroke="currentColor"/><circle cx="339" cy="62" r="7" fill="#aee6dd" stroke="currentColor"/></svg>
+<div class="facts label" aria-live="polite"><span id="shot-name">Coup direct</span><span id="shot-count">0 bande</span><span id="shot-shape">Ligne droite</span></div></div>
+</section>
+<section class="wrap cards" id="club"><div class="cards-heading"><p class="label">Le club</p><h2>Le jeu se partage.</h2></div><div class="grid">
+<a class="card" href="../billard-loisir/"><span class="card-image"><img src="https://billard-presquile-guerande.fr/wp-content/uploads/2024/10/IMG_6180-scaled-1-1024x768.jpg" alt="Des joueurs autour des tables de billard" width="1024" height="768" loading="lazy"><span class="arrow" aria-hidden="true"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M3 9 9 3 M4 3h5v5"/></svg></span></span><div class="caption"><h3>Billard loisir</h3><span class="label">Découvrir</span></div></a>
+<a class="card" href="../competitions/"><span class="card-image"><img src="https://billard-presquile-guerande.fr/wp-content/uploads/2026/05/2026-04-30-1024x664.jpeg" alt="Une partie de Blackball sur une table bleue" width="1024" height="664" loading="lazy"><span class="arrow" aria-hidden="true"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M3 9 9 3 M4 3h5v5"/></svg></span></span><div class="caption"><h3>Compétitions</h3><span class="label">Agenda et résultats</span></div></a>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="footer-brand"><h2>Billard Presqu’île<br>Guérande.</h2><p>Blackball, billard américain, billard français et snooker.</p></div><div><h3 class="label">Le club</h3><a href="../ecole/">École de billard</a><a href="../partenaires/">Partenaires</a></div><div><h3 class="label">Contact</h3><a href="mailto:billardpresquileguerande@gmail.com">Nous écrire</a><a href="tel:+33609747711">06 09 74 77 11</a></div><div class="legal">© Billard Presqu’île Guérande · Réalisé par Vaibhav Kamra (<a href="https://vaib.cc/">vaib.cc</a>)</div></div></footer>
+<script>
+const body = document.body;
+const menu = document.querySelector('.menu');
+const nav = document.querySelector('.nav-links');
+function setMenu(open) {
+  nav.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', open);
+  menu.firstElementChild.textContent = open ? '−' : '+';
+}
+menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') === 'false'));
+nav.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+    setMenu(false);
+    menu.focus();
+  }
+});
+body.classList.add('ready');
+
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const ball = document.querySelector('.ball');
+const dots = Array.from(ball.querySelectorAll('.dot'));
+const letters = Array.from(document.querySelectorAll('.wordmark span'));
+const hero = document.querySelector('.hero');
+const demo = document.querySelector('.demo');
+const trace = document.querySelector('#trace');
+const ribbon = document.querySelector('.ribbon');
+const pause = document.querySelector('.pause');
+const shotButtons = Array.from(document.querySelectorAll('[data-shot]'));
+const facts = ['shot-name', 'shot-count', 'shot-shape'].map(id => document.getElementById(id));
+const shots = {
+  direct: ['M66 158 L339 62', 'Coup direct', '0 bande', 'Ligne droite'],
+  bank: ['M66 158 L262 16 L339 62', 'Coup par la bande', '1 bande', 'Un rebond'],
+  double: ['M66 158 L190 192 L383 86 L339 62', 'Coup à deux bandes', '2 bandes', 'Deux rebonds']
+};
+let traceFrame = 0;
+function drawTrace() {
+  cancelAnimationFrame(traceFrame);
+  trace.style.transition = 'none';
+  trace.style.strokeDasharray = '';
+  trace.style.strokeDashoffset = '';
+  if (reduced.matches) return;
+  const length = trace.getTotalLength();
+  trace.style.strokeDasharray = length;
+  trace.style.strokeDashoffset = length;
+  trace.getBoundingClientRect();
+  traceFrame = requestAnimationFrame(() => {
+    trace.style.transition = '';
+    trace.style.strokeDashoffset = 0;
+  });
+}
+shotButtons.forEach(button => button.addEventListener('click', () => {
+  const [path, ...labels] = shots[button.dataset.shot];
+  trace.setAttribute('d', path);
+  facts.forEach((fact, i) => { fact.textContent = labels[i]; });
+  shotButtons.forEach(item => item.setAttribute('aria-pressed', item === button));
+  drawTrace();
+}));
+const observer = new IntersectionObserver(entries => {
+  if (entries[0].isIntersecting) {
+    drawTrace();
+    observer.disconnect();
+  }
+}, { threshold: .35 });
+observer.observe(demo);
+
+pause.addEventListener('click', () => {
+  const paused = ribbon.classList.toggle('paused');
+  pause.setAttribute('aria-pressed', paused);
+  pause.textContent = paused ? 'Reprendre' : 'Pause';
+  pause.setAttribute('aria-label', paused ? 'Reprendre le défilement' : 'Mettre le défilement en pause');
+});
+
+const desktop = matchMedia('(min-width: 621px)');
+const marks = [[-.48,-.44,.76],[.46,-.55,.70],[-.1,.22,.97],[.61,.39,.69],[-.5,-.35,-.79],[.13,.66,-.74]];
+const restingDots = dots.map(dot => dot.getAttribute('style'));
+let frame = 0;
+
+function schedule() {
+  if (!frame && !reduced.matches) frame = requestAnimationFrame(render);
+}
+function render() {
+  frame = 0;
+  const mobile = !desktop.matches;
+  const scroll = Math.max(0, scrollY);
+  const progress = Math.min(1, scroll / Math.max(700, hero.offsetHeight));
+  const eased = progress * progress * (3 - 2 * progress);
+  const fade = 1 - Math.min(1, Math.max(0, (progress - .68) / .32));
+  const x = innerWidth * (mobile ? .69 - .32 * eased : .76 - .48 * eased);
+  const startingY = mobile ? Math.min(565, hero.offsetHeight * .74) : Math.max(285, innerHeight * .49);
+  const y = startingY - (mobile ? 205 : 145) * eased;
+  const scale = 1 - .49 * eased;
+  ball.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0) translate(-50%,-50%) scale(' + scale + ')';
+  ball.style.opacity = fade;
+  ball.style.visibility = fade <= 0 ? 'hidden' : 'visible';
+  const base = letters.length / 2 - .5;
+  letters.forEach((letter, i) => {
+    letter.style.transform = 'translate(' + ((i - base) * eased * 8) + 'px,' + (eased * 24) + 'px)';
+  });
+  const angle = eased * 5;
+  dots.forEach((dot, i) => {
+    const [px, py, pz] = marks[i];
+    const rx = px * Math.cos(angle) + pz * Math.sin(angle);
+    const depth = pz * Math.cos(angle) - px * Math.sin(angle);
+    dot.style.visibility = depth > .06 ? 'visible' : 'hidden';
+    dot.style.setProperty('--x', (50 + rx * 47) + '%');
+    dot.style.setProperty('--y', (50 + py * 47 + eased * rx * 8) + '%');
+    dot.style.setProperty('--angle', (Math.atan2(py, rx) * 180 / Math.PI) + 'deg');
+    dot.style.setProperty('--depth', Math.max(.19, depth).toFixed(3));
+  });
+}
+function updateMotion() {
+  const moving = !reduced.matches;
+  body.classList.toggle('motion', moving);
+  if (moving) {
+    schedule();
+  } else {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    ball.removeAttribute('style');
+    letters.forEach(letter => letter.removeAttribute('style'));
+    dots.forEach((dot, i) => dot.setAttribute('style', restingDots[i]));
+    drawTrace();
+  }
+}
+window.addEventListener('scroll', schedule, { passive: true });
+window.addEventListener('resize', schedule);
+reduced.addEventListener('change', updateMotion);
+updateMotion();
+</script>
+</body>
+</html>
