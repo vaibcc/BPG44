@@ -29,3 +29,7 @@ Page `public/les-packs-billard/` : cinq formules, licence FFB incluse, paiement 
 ## Académie — développement à venir
 
 Section 02 de la page École, réservée aux articles pédagogiques automatisés après validation. Voir [exigences et suivi](docs/academie.md). Automatisation non activée.
+
+## Contact officiel
+
+Adresse publique de contact depuis le 11 décembre 2026 : `contact@bpg44.fr`. Délivrabilité et configuration de la messagerie à vérifier séparément. Les cinq éditions de l’Académie sont également accessibles depuis la page Actualités.
