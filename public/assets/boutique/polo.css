@@ -53,3 +53,35 @@
 @media(prefers-reduced-motion:reduce){.shop-page *{scroll-behavior:auto!important}}
 
 .polo-view canvas[hidden]{display:none}.polo-buttons button:disabled{opacity:.45;cursor:not-allowed}
+
+/* Collection carousel V2: a single stage and a single WebGL context. */
+.collection-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;padding:clamp(35px,5vw,70px) 0 25px}
+.collection-heading h1{font-size:clamp(48px,8vw,112px);letter-spacing:-.08em;line-height:.95;margin:8px 0 0}.collection-heading h1 span{color:var(--cyan)}
+.collection-heading p{color:#c5d9d4;line-height:1.55}
+.collection-hero{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(210px,.7fr) minmax(0,1.3fr);gap:20px;align-items:center;padding:clamp(18px,3vw,40px);border:1px solid #aee6dd40;border-radius:26px;overflow:hidden;background:radial-gradient(ellipse at 68% 43%,#225650 0%,#123a38 34%,#07191e 80%);min-height:650px}
+.collection-backword{position:absolute;inset:0;display:grid;place-items:center;z-index:-1;pointer-events:none;color:#aee6dd0e;font-size:clamp(70px,16vw,230px);font-weight:850;letter-spacing:-.09em;white-space:nowrap;overflow:hidden}
+.collection-info{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:17px;padding:14px 0}
+.collection-count{font:700 12px/1.3 system-ui,sans-serif;letter-spacing:.14em;color:#aee6dd}
+.collection-badge{display:inline-flex;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border:1px solid #aee6dd65;border-radius:999px;color:#c5e8df}
+.collection-info h2{font-size:clamp(38px,5vw,76px);line-height:.98;letter-spacing:-.065em;margin:0;overflow-wrap:anywhere}
+.collection-info p{max-width:400px;color:#c5d9d4;line-height:1.65;font-size:15px}
+.collection-info .collection-subtitle{color:var(--cyan);font-size:13px;font-weight:700;letter-spacing:.06em}
+.collection-info .collection-disclaimer{font-size:12px;color:#a9c5be}
+.collection-stage{min-width:0;position:relative;z-index:1}.collection-stage .polo-view{height:clamp(360px,53vh,560px)}
+.collection-stage .polo-controls{background:#07191e90;border-radius:14px}.collection-stage .polo-stage-top{padding:10px 0 0}.collection-stage .polo-status{padding:0 0 8px}
+.collection-arrows{display:flex;gap:10px;justify-content:flex-end;grid-column:1/-1}
+.collection-arrows button{height:52px;width:52px;border-radius:50%;border:1px solid #aee6dd80;background:#07191e;color:#aee6dd;font-size:23px;cursor:pointer}
+.collection-arrows button:hover{background:#aee6dd;color:#07191e}
+.collection-index{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;border-top:1px solid #aee6dd35;padding-top:16px}
+.collection-index button{font:inherit;text-align:left;background:#07191e80;border:1px solid #aee6dd25;border-radius:12px;padding:12px 10px;min-width:0;color:#e4ece8;cursor:pointer;display:flex;flex-direction:column;gap:6px;min-height:85px}
+.collection-index button[aria-pressed=true]{border-color:#aee6dd;background:#123a38;box-shadow:inset 0 3px #aee6dd}
+.collection-index button span{font-size:10px;color:#aee6dd;letter-spacing:.12em}.collection-index button strong{font-size:13px;overflow-wrap:anywhere}.collection-index button small{font-size:10px;color:#b9d1cc}
+.collection-reference{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,5vw,60px);padding:56px 0;border-bottom:1px solid #aee6dd30}
+.collection-reference figure{margin:0}.collection-reference img{width:100%;max-height:350px;object-fit:contain;background:#123a38;border-radius:18px}.collection-reference figcaption{font-size:12px;color:#a9c5be;padding:10px 0}
+.collection-reference h2,.collection-catalog h2{font-size:clamp(30px,4vw,54px);line-height:1.08;margin:12px 0 20px}.collection-reference p{color:#c5d9d4;line-height:1.7;margin-bottom:24px}
+.collection-catalog{padding:45px 0 65px}.collection-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.collection-list article{background:#123a38;border:1px solid #aee6dd35;border-radius:18px;padding:22px;display:flex;flex-direction:column;align-items:start;gap:15px}.collection-list article h3{font-size:24px;margin:6px 0 12px}.collection-list article p{color:#c5d9d4;line-height:1.6}.collection-list article button{margin-top:auto;border-radius:999px;cursor:pointer;background:transparent}
+.collection-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.collection-info [hidden],.collection-stage [hidden]{display:none!important}
+.collection-index button:focus-visible,.collection-arrows button:focus-visible,.collection-list button:focus-visible{outline:2px solid #aee6dd;outline-offset:3px}
+@media(max-width:850px){.collection-heading{align-items:flex-start;flex-direction:column;gap:10px}.collection-hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:16px;gap:14px}.collection-stage{order:-2}.collection-arrows{order:-1;justify-content:space-between}.collection-index{grid-template-columns:repeat(3,minmax(0,1fr))}.collection-info h2{font-size:42px}.collection-stage .polo-view{height:clamp(300px,48vh,460px)}.collection-reference{grid-template-columns:1fr}.collection-list{grid-template-columns:1fr}.collection-index button{min-height:70px}}
+@media(max-width:380px){.collection-index{grid-template-columns:repeat(2,minmax(0,1fr))}}
