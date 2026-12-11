@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="cue-ivory" cx="30%" cy="24%" r="77%">
+      <stop stop-color="#fff"/><stop offset=".39" stop-color="#faf9f1"/>
+      <stop offset=".70" stop-color="#e5e3d8"/><stop offset=".9" stop-color="#b9c3bd"/><stop offset="1" stop-color="#839993"/>
+    </radialGradient>
+    <radialGradient id="cue-gloss" cx="32%" cy="23%" r="46%">
+      <stop stop-color="#fff" stop-opacity=".76"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="200" cy="200" r="196" fill="url(#cue-ivory)"/>
+  <g fill="#c72126">
+    <ellipse cx="101" cy="82" rx="10" ry="17" transform="rotate(-130 101 82)"/>
+    <ellipse cx="351" cy="173" rx="10" ry="17" transform="rotate(-10 351 173)"/>
+    <ellipse cx="147" cy="344" rx="10" ry="17" transform="rotate(110 147 344)"/>
+  </g>
+  <circle cx="200" cy="200" r="196" fill="url(#cue-gloss)"/>
+</svg>
