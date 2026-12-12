@@ -38,34 +38,44 @@ async function start() {
   const box = new T.Box3().setFromObject(shirt);
   const size = box.getSize(new T.Vector3());
 
-  // The text is painted only on a transparent local canvas. Follow the back
-  // surface so the preview turns with the garment and does not float behind it.
-  const labelCanvas = document.createElement('canvas');
-  labelCanvas.width = 768;
-  labelCanvas.height = 144;
-  const context = labelCanvas.getContext('2d');
-  const labelTexture = new T.CanvasTexture(labelCanvas);
-  labelTexture.colorSpace = T.SRGBColorSpace;
-  const width = size.x * .50, height = width * .1875, yBase = size.y * .075;
-  const geometry = new T.PlaneGeometry(width, height, 24, 8);
-  const positions = geometry.attributes.position;
-  const ray = new T.Raycaster();
-  const rayDirection = new T.Vector3(0, 0, 1);
-  for (let i = 0; i < positions.count; i++) {
-    const x = -positions.getX(i), y = positions.getY(i) + yBase;
-    ray.set(new T.Vector3(x, y, box.min.z - 1), rayDirection);
-    const hit = ray.intersectObject(shirt, true)[0];
-    positions.setXYZ(i, x, y, (hit?.point.z ?? box.min.z) - .004);
+  // The back photo occupies the top-right quadrant of this GLB's texture atlas.
+  // Paint onto a private texture copy so the name follows the fabric at all angles.
+  let cloth;
+  shirt.traverse(node => { if (!cloth && node.isMesh && node.material?.map) cloth = node.material; });
+  const originalMap = cloth.map;
+  const atlas = originalMap.image;
+  const nameCanvas = document.createElement('canvas');
+  nameCanvas.width = atlas.width;
+  nameCanvas.height = atlas.height;
+  const context = nameCanvas.getContext('2d');
+  const personalizedMap = new T.CanvasTexture(nameCanvas);
+  personalizedMap.colorSpace = originalMap.colorSpace;
+  personalizedMap.flipY = originalMap.flipY;
+  personalizedMap.wrapS = originalMap.wrapS;
+  personalizedMap.wrapT = originalMap.wrapT;
+  personalizedMap.magFilter = originalMap.magFilter;
+  personalizedMap.minFilter = originalMap.minFilter;
+  personalizedMap.anisotropy = originalMap.anisotropy;
+  const scale = nameCanvas.width / 1600;
+  function showName(value) {
+    if (!value) {
+      cloth.map = originalMap;
+      return;
+    }
+    context.setTransform(1, 0, 0, 1, 0, 0);
+    context.drawImage(atlas, 0, 0);
+    // Erase only the small ST mark using nearby plain black fabric.
+    context.drawImage(atlas, 1174 * scale, 146 * scale, 52 * scale, 28 * scale,
+      1174 * scale, 117 * scale, 52 * scale, 28 * scale);
+    context.setTransform(scale, 0, 0, scale, 0, 0);
+    context.font = '650 32px system-ui, sans-serif';
+    context.textAlign = 'center';
+    context.textBaseline = 'middle';
+    context.fillStyle = '#f2f2f2';
+    context.fillText(value, 1198, 131, 224);
+    personalizedMap.needsUpdate = true;
+    cloth.map = personalizedMap;
   }
-  positions.needsUpdate = true;
-  geometry.computeVertexNormals();
-  const label = new T.Mesh(geometry, new T.MeshBasicMaterial({
-    map: labelTexture, transparent: true, depthWrite: false, polygonOffset: true,
-    polygonOffsetFactor: -1, side: T.DoubleSide,
-  }));
-  label.visible = false;
-  label.renderOrder = 1;
-  pivot.add(label);
 
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const tau = 2 * Math.PI;
@@ -104,20 +114,7 @@ async function start() {
   }
   range.addEventListener('input', () => rotate(Number(range.value)));
   nameInput.addEventListener('input', () => {
-    const value = nameInput.value.trim();
-    context.clearRect(0, 0, 768, 144);
-    context.font = '700 95px system-ui, sans-serif';
-    context.textAlign = 'center';
-    context.textBaseline = 'middle';
-    context.lineWidth = 6;
-    context.strokeStyle = '#10191c';
-    context.fillStyle = '#ffffff';
-    if (value) {
-      context.strokeText(value, 384, 74, 708);
-      context.fillText(value, 384, 74, 708);
-    }
-    labelTexture.needsUpdate = true;
-    label.visible = Boolean(value);
+    showName(nameInput.value.trim());
     rotate(180);
   });
   const resize = () => { projection(); invalidate(); };
