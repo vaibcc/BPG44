@@ -18,3 +18,16 @@
 
 /* Suivi CueScore */
 .bpg-score-viewer{margin:0 0 32px;scroll-margin-top:96px}.bpg-score-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}.bpg-score-filters label{display:grid;gap:6px;color:#d9ecee;font-size:13px}.bpg-score-filters select,.bpg-score-filters input{width:100%;min-width:0;background:#0a252d;color:#fff;border:1px solid #6b969d;border-radius:8px;padding:10px;font:inherit}.bpg-score-status{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;margin:12px 0}.bpg-live{display:inline-flex;align-items:center;gap:5px;border:1px solid #ff7777;color:#fff;background:#a71928;padding:3px 7px;border-radius:5px;font-weight:800;font-size:11px;letter-spacing:.07em;white-space:nowrap}.bpg-live:before{content:'';width:7px;height:7px;background:#fff;border-radius:50%;animation:bpg-live-pulse 1.4s ease-in-out infinite}@keyframes bpg-live-pulse{50%{opacity:.3}}@media(prefers-reduced-motion:reduce){.bpg-live:before{animation:none}}.bpg-category-list,.bpg-agenda-scores{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px;align-items:center}.bpg-score-link{display:inline-flex;gap:5px;align-items:center;background:#102e36;color:#b9f1ee;border:1px solid #48757a;border-radius:7px;padding:6px 9px;font:inherit;font-size:12px;cursor:pointer;text-decoration:none}.bpg-score-link:focus-visible{outline:2px solid #aee6dd;outline-offset:3px}.bpg-score-matches{list-style:none;padding:0;max-height:520px;overflow:auto;margin:10px 0}.bpg-score-match{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:7px 12px;align-items:center;padding:11px 6px;border-bottom:1px solid #ffffff22;font-size:14px}.bpg-score-match span{overflow-wrap:anywhere}.bpg-score-match span:nth-child(3){text-align:right}.bpg-score-match strong{font-variant-numeric:tabular-nums;color:#aee6dd;white-space:nowrap}.bpg-score-match small{grid-column:1/-1;color:#b8d1d6;text-align:center}.bpg-season-resources{margin-top:16px}.bpg-season-resources summary{cursor:pointer;color:#aee6dd}.fixture-hour .bpg-live{margin-top:4px}
+
+/* CueScore lives on a light panel, unlike the dark monthly calendar. */
+.bpg-inner .bpg-score-viewer .bpg-score-filters label{color:#254a46}
+.bpg-inner .bpg-score-viewer .bpg-score-match strong{color:#07594f}
+.bpg-inner .bpg-score-viewer .bpg-score-match small{color:#435b59}
+.bpg-inner .bpg-score-viewer .bpg-score-match{border-bottom-color:#c8d6d1}
+.bpg-inner .bpg-season-resources{border:1px solid #a4bdb5;border-radius:10px;background:#e5efeb;padding:12px 14px}
+.bpg-inner .bpg-season-resources summary{color:#07594f;font-weight:700;line-height:1.5;min-height:44px;padding:10px 0;overflow-wrap:anywhere}
+.bpg-inner .bpg-season-resources summary:hover{color:#07191e}
+.bpg-inner .bpg-season-resources summary:focus-visible{outline:2px solid #07594f;outline-offset:3px;border-radius:4px}
+.bpg-inner .bpg-season-resources .note{color:#254a46}
+.bpg-inner .bpg-season-resources .bpg-score-link{color:#e4fffa;background:#102e36;border-color:#48757a}
+.bpg-inner .bpg-score-viewer .bpg-score-link:focus-visible{outline-color:#07594f}
