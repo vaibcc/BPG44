@@ -1,5 +1,30 @@
-;(()=>{const nav=document.querySelector('#navigation'),cta=document.querySelector('.nav-cta');if(!nav||!cta||document.querySelector('.chief-timer-cta'))return;const src=document.currentScript?.src;if(!src)return;const url=new URL('../chief-timer/',src).href;const link=document.createElement('a');link.className='chief-timer-mobile';link.href=url;link.textContent='Chief Timer';const join=nav.querySelector('.mobile-join');if(join)join.after(link);else nav.append(link);const group=document.createElement('div');group.className='bpg-nav-actions';const desktop=link.cloneNode(true);desktop.className='button small nav-cta chief-timer-cta';cta.before(group);group.append(cta,desktop);})();
-(()=>{const menu=document.querySelector('.menu'),nav=document.querySelector('#navigation');const mq=window.matchMedia('(max-width:1450px)');function sync(){nav.hidden=mq.matches;menu.setAttribute('aria-expanded',String(!nav.hidden));}if(menu&&nav){sync();mq.addEventListener('change',sync);menu.addEventListener('click',()=>{nav.hidden=!nav.hidden;menu.setAttribute('aria-expanded',String(!nav.hidden));});nav.addEventListener('click',e=>{if(mq.matches&&e.target.closest('a')){nav.hidden=true;menu.setAttribute('aria-expanded','false');}});}const search=document.querySelector('#search'),category=document.querySelector('#category'),count=document.querySelector('#count');const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();function filter(){let n=0;document.querySelectorAll('#archive .story').forEach(el=>{el.hidden=!(norm(el.dataset.search).includes(norm(search.value))&&(!category.value||el.dataset.category===category.value));if(!el.hidden)n++;});count.textContent=n+' article'+(n>1?'s':'')+' affiché'+(n>1?'s':'');}if(search&&category){search.addEventListener('input',filter);category.addEventListener('change',filter);}})();
+;(()=>{
+'use strict';
+const src=document.currentScript?.src,nav=document.querySelector('#navigation'),shell=nav?.closest('.nav'),menu=shell?.querySelector('.menu');
+if(!src||!nav||!shell||!menu)return;
+const base=new URL('../',src),url=path=>new URL(path,base).href;
+const path=location.pathname.replace(/index\.html$/,'').replace(/\/$/,'');
+const current=dest=>{const u=new URL(dest);return !u.hash&&u.pathname.replace(/\/$/,'')===path};
+const a=(label,dest,cls)=>{const n=document.createElement('a');n.textContent=label;n.href=url(dest);if(cls)n.className=cls;if(current(n.href))n.setAttribute('aria-current','page');return n};
+const group=(label,items)=>{const d=document.createElement('details');d.className='bpg-nav-dropdown';const s=document.createElement('summary');s.textContent=label;d.append(s);const panel=document.createElement('div');panel.className='bpg-nav-panel';for(const item of items){if(typeof item==='string'){const h=document.createElement('span');h.className='bpg-nav-heading';h.textContent=item;panel.append(h)}else panel.append(a(item[0],item[1]))}if(panel.querySelector('[aria-current]'))s.classList.add('bpg-nav-current');d.append(panel);return d};
+const club=group('Le Club',['Découvrir',['Présentation & disciplines','#club'],['Nos équipes','#equipes-2026-2027'],['Comité directeur','comite-directeur/'],['Nos partenaires','partenaires/'],['Galerie photos','galerie/'],'Ressources & services',['Documents & règlements','academie/reglements-ffb/'],['Nos applications · Chief Timer','chief-timer/'],['Horaires & tarifs','les-packs-billard/'],['Contact & accès','#contact']]);
+const agenda=group('Agenda & résultats',[['Calendrier général','competitions/#calendar-title'],['Compétitions','competitions/'],['Scores en direct','competitions/#bpg-score-viewer']]);
+const school=group('École',[['École de billard','ecole/'],['Académie en ligne','ecole/#academie'],['Billard au féminin','billard-au-feminin/']]);
+nav.replaceChildren(a('Accueil','./'),a('Actualités','blog/'),agenda,school,a('Boutique','boutique/'),club);
+const old=shell.querySelector('.bpg-nav-actions');if(old)old.remove();else shell.querySelector('.nav-cta')?.remove();
+const actions=document.createElement('div');actions.className='bpg-nav-actions';actions.append(a('Adhérer ↗','les-packs-billard/','button small nav-cta'),a('Chief Timer','chief-timer/','button small nav-cta chief-timer-cta'));shell.append(actions);shell.classList.add('bpg-nav-v2');
+const mq=window.matchMedia('(max-width:1120px)'),groups=[club,agenda,school];
+const closeGroups=except=>groups.forEach(d=>{if(d!==except)d.open=false});
+function setMenu(open){nav.hidden=!open;menu.setAttribute('aria-expanded',String(open));if(!open)closeGroups()}
+function sync(){closeGroups();setMenu(!mq.matches)}
+menu.textContent='Menu';menu.setAttribute('aria-label','Menu principal');menu.addEventListener('click',()=>setMenu(nav.hidden));
+mq.addEventListener('change',sync);sync();
+for(const d of groups)d.addEventListener('toggle',()=>{if(d.open)closeGroups(d)});
+nav.addEventListener('click',e=>{if(e.target.closest('a')){closeGroups();if(mq.matches)setMenu(false)}});
+document.addEventListener('click',e=>{if(!shell.contains(e.target)){closeGroups();if(mq.matches)setMenu(false)}});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;const open=groups.find(d=>d.open);if(open){open.open=false;open.querySelector('summary').focus()}else if(mq.matches&&!nav.hidden){setMenu(false);menu.focus()}});
+})();
+(()=>{const search=document.querySelector('#search'),category=document.querySelector('#category'),count=document.querySelector('#count');const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();function filter(){let n=0;document.querySelectorAll('#archive .story').forEach(el=>{el.hidden=!(norm(el.dataset.search).includes(norm(search.value))&&(!category.value||el.dataset.category===category.value));if(!el.hidden)n++;});count.textContent=n+' article'+(n>1?'s':'')+' affiché'+(n>1?'s':'');}if(search&&category){search.addEventListener('input',filter);category.addEventListener('change',filter);}})();
 ;(()=>{'use strict';const target=document.querySelector('[data-upcoming]');if(!target)return;
 const src=new URL('fixtures.json',document.currentScript.src),agenda=new URL('../competitions/',document.currentScript.src),clock=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}),fmt=new Intl.DateTimeFormat('fr-FR',{dateStyle:'long',timeZone:'UTC'});
 const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n};
