@@ -1,18 +1,13 @@
-(function(root){
-"use strict";
-function createClock(now,notify){
-let remaining=45000, deadline=0, phase="ready", player=0, used=[false,false], afterBreak=false, warned=false, frame=1, initial=45000;
-const emit=()=>notify?.(snapshot());
-function snapshot(){return {remaining:phase==="running"?Math.max(0,deadline-now()):remaining,phase,player,used:[...used],afterBreak,warned,frame,initial}}
-function tick(){if(phase!=="running")return null;const t=now();remaining=Math.max(0,deadline-t);
-if(!warned&&remaining<=20000){warned=true;if(remaining<20000){remaining=20000;deadline=t+20000}emit();return "warning"}
-if(remaining===0){phase="expired";emit();return "foul"}return null}
-function shot(seconds,p,run=false){player=p;remaining=seconds*1000;initial=remaining;afterBreak=seconds===90;warned=false;phase=run?"running":"ready";deadline=run?now()+remaining:0;emit()}
-function start(){if(phase!=="ready"&&phase!=="paused")return false;deadline=now()+remaining;phase="running";emit();return true}
-function pause(){if(phase!=="running")return false;remaining=Math.max(0,deadline-now());phase="paused";emit();return true}
-function extend(){if(!["running","paused"].includes(phase)||afterBreak||used[player]||snapshot().remaining<=0)return false;remaining=snapshot().remaining+45000;initial+=45000;used[player]=true;warned=false;if(phase==="running")deadline=now()+remaining;emit();return true}
-function newFrame(p){frame++;used=[false,false];shot(90,p,false)}
-return {snapshot,tick,start,pause,extend,shot,newFrame};
+(function(root){"use strict";function createClock(now,cfg){
+ let remaining=cfg.opening*1000,initial=remaining,deadline=0,phase="ready",opening=true,used=[0,0],extended=false,warned=false,lastSecond=null;
+ const snapshot=()=>({remaining:phase==="running"?Math.max(0,deadline-now()):remaining,initial,phase,opening,used:[...used],extended});
+ function start(){if(!["ready","paused"].includes(phase))return false;deadline=now()+remaining;phase="running";return true}
+ function pause(){if(phase!=="running")return false;remaining=Math.max(0,deadline-now());phase="paused";return true}
+ function advance(){if(phase==="ready")return start();if(phase==="paused")return false;remaining=cfg.shot*1000;initial=remaining;deadline=now()+remaining;phase="running";opening=false;extended=false;warned=false;lastSecond=null;return true}
+ function extend(p){if(![0,1].includes(p)||phase!=="running"||opening||extended||used[p]>=cfg.max||snapshot().remaining<=0)return false;remaining=snapshot().remaining+cfg.extension*1000;initial+=cfg.extension*1000;deadline=now()+remaining;used[p]++;extended=true;warned=remaining<=cfg.warning*1000;lastSecond=null;return true}
+ function tick(){if(phase!=="running")return null;const t=now();remaining=Math.max(0,deadline-t);const threshold=cfg.warning*1000;if(!warned&&remaining<=threshold){warned=true;if(remaining<threshold){remaining=threshold;deadline=t+threshold}return {kind:"warning",n:cfg.warning}}if(remaining===0){phase="expired";return {kind:"foul"}}const n=Math.ceil(remaining/1000);if(n<=5&&n>=1&&n!==lastSecond){lastSecond=n;return {kind:"countdown",n}}return null}
+ function reset(){remaining=cfg.opening*1000;initial=remaining;deadline=0;phase="ready";opening=true;used=[0,0];extended=false;warned=false;lastSecond=null}
+ return {snapshot,start,pause,advance,extend,tick,reset}
 }
-root.BPGClock={createClock};
-})(typeof globalThis!=="undefined"?globalThis:window);
+function level(s,cfg){const n=Math.ceil(s.remaining/1000);return s.phase==="expired"?"expired":s.phase==="running"&&n<=4&&n>0?"flash":n<=cfg.urgent?"urgent":n<=cfg.warning?"warning":"normal"}
+root.BPGClock={createClock,level};})(globalThis);
