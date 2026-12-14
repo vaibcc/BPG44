@@ -8,12 +8,12 @@ const current=dest=>{const u=new URL(dest);return !u.hash&&u.pathname.replace(/\
 const a=(label,dest,cls)=>{const n=document.createElement('a');n.textContent=label;n.href=url(dest);if(cls)n.className=cls;if(current(n.href))n.setAttribute('aria-current','page');return n};
 const group=(label,items)=>{const d=document.createElement('details');d.className='bpg-nav-dropdown';const s=document.createElement('summary');s.textContent=label;d.append(s);const panel=document.createElement('div');panel.className='bpg-nav-panel';for(const item of items){if(typeof item==='string'){const h=document.createElement('span');h.className='bpg-nav-heading';h.textContent=item;panel.append(h)}else panel.append(a(item[0],item[1]))}if(panel.querySelector('[aria-current]'))s.classList.add('bpg-nav-current');d.append(panel);return d};
 const club=group('Le Club',['Découvrir',['Présentation & disciplines','#club'],['Nos équipes','#equipes-2026-2027'],['Comité directeur','comite-directeur/'],['Nos partenaires','partenaires/'],['Galerie photos','galerie/'],'Ressources & services',['Documents & règlements','academie/reglements-ffb/'],['Nos applications · Chief Timer','chief-timer/'],['Horaires & tarifs','les-packs-billard/'],['Contact & accès','#contact']]);
-const agenda=group('Agenda & résultats',[['Calendrier général','competitions/#calendar-title'],['Compétitions','competitions/'],['Scores en direct','competitions/#bpg-score-viewer']]);
-const school=group('École',[['École de billard','ecole/'],['Académie en ligne','ecole/#academie'],['Billard au féminin','billard-au-feminin/']]);
+const agenda=a('Agenda & résultats','competitions/');
+const school=a('École','ecole/');
 nav.replaceChildren(a('Accueil','./'),a('Actualités','blog/'),agenda,school,a('Boutique','boutique/'),club);
 const old=shell.querySelector('.bpg-nav-actions');if(old)old.remove();else shell.querySelector('.nav-cta')?.remove();
 const actions=document.createElement('div');actions.className='bpg-nav-actions';actions.append(a('Adhérer ↗','les-packs-billard/','button small nav-cta'),a('Chief Timer','chief-timer/','button small nav-cta chief-timer-cta'));shell.append(actions);shell.classList.add('bpg-nav-v2');
-const mq=window.matchMedia('(max-width:1120px)'),groups=[club,agenda,school];
+const mq=window.matchMedia('(max-width:1120px)'),groups=[club];
 const closeGroups=except=>groups.forEach(d=>{if(d!==except)d.open=false});
 function setMenu(open){nav.hidden=!open;menu.setAttribute('aria-expanded',String(open));if(!open)closeGroups()}
 function sync(){closeGroups();setMenu(!mq.matches)}
