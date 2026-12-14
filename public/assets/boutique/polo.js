@@ -57,6 +57,19 @@ async function start() {
   personalizedMap.minFilter = originalMap.minFilter;
   personalizedMap.anisotropy = originalMap.anisotropy;
   const scale = nameCanvas.width / 1600;
+  let nameFont = 'sans-serif';
+  let fontRequest;
+  function loadNameFont() {
+    if (!fontRequest && 'FontFace' in window && document.fonts) {
+      const fontUrl = new URL('./Montserrat-Variable.ttf', import.meta.url);
+      fontRequest = Promise.resolve().then(() => new FontFace('BPG Montserrat', `url("${fontUrl.href}")`, {weight: '100 900', style: 'normal'}).load()).then(font => {
+        document.fonts.add(font);
+        nameFont = '"BPG Montserrat", sans-serif';
+        showName(nameInput.value.trim());
+        invalidate();
+      }).catch(() => { /* Keep the local sans-serif fallback if the font cannot load. */ });
+    }
+  }
   function showName(value) {
     if (!value) {
       cloth.map = originalMap;
@@ -68,11 +81,26 @@ async function start() {
     context.drawImage(atlas, 1174 * scale, 146 * scale, 52 * scale, 28 * scale,
       1174 * scale, 117 * scale, 52 * scale, 28 * scale);
     context.setTransform(scale, 0, 0, scale, 0, 0);
-    context.font = '650 32px system-ui, sans-serif';
-    context.textAlign = 'center';
+    // Match the reference polo: light geometric capitals with generous tracking.
+    const lettering = value.normalize('NFC').toLocaleUpperCase('fr-FR');
+    const glyphs = Array.from(lettering);
+    context.font = `300 32px ${nameFont}`;
+    context.textAlign = 'left';
     context.textBaseline = 'middle';
     context.fillStyle = '#f2f2f2';
-    context.fillText(value, 1198, 131, 224);
+    const tracking = 3.2;
+    const widths = glyphs.map(glyph => context.measureText(glyph).width);
+    const width = widths.reduce((total, w) => total + w, 0) + tracking * Math.max(0, glyphs.length - 1);
+    const fit = Math.min(1, 224 / Math.max(1, width));
+    context.save();
+    context.translate(1198, 131);
+    context.scale(fit, 1);
+    let x = -width / 2;
+    glyphs.forEach((glyph, index) => {
+      context.fillText(glyph, x, 0);
+      x += widths[index] + tracking;
+    });
+    context.restore();
     personalizedMap.needsUpdate = true;
     cloth.map = personalizedMap;
   }
@@ -115,6 +143,7 @@ async function start() {
   range.addEventListener('input', () => rotate(Number(range.value)));
   nameInput.addEventListener('input', () => {
     showName(nameInput.value.trim());
+    if (nameInput.value.trim()) loadNameFont();
     rotate(180);
   });
   const resize = () => { projection(); invalidate(); };
