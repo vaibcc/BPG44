@@ -100,7 +100,7 @@ body[data-timer-paused=true] .actions #pause{background:#9b8cff;border-color:#b9
 <p class="ct-entry-kicker">BPG44 · Chief Timer</p>
 <h1 id="entry-title">Comment voulez-vous utiliser le chrono&nbsp;?</h1>
 <div class="ct-entry-options">
-<a class="ct-entry-link ct-primary" href="?mode=timer">Ouvrir le chrono directement</a>
+<a class="ct-entry-link ct-primary" href="?mode=timer">Aller directement au chrono</a>
 <a class="ct-entry-link" href="?mode=shared">Afficher sur un ou plusieurs écrans</a>
 </div>
 <a class="ct-entry-back" href="../">Retour au site du club</a>
@@ -112,8 +112,12 @@ body[data-timer-paused=true] .actions #pause{background:#9b8cff;border-color:#b9
 <label for="share-label">Nom de la table ou du match</label>
 <input id="share-label" class="ct-entry-input" type="text" maxlength="60" placeholder="Ex. : Table 17">
 <div class="ct-join-options" aria-label="Options pour rejoindre un chrono">
-<details><summary>Rechercher sur le même réseau Wi-Fi</summary><p>Les sessions détectées s’afficheront ici. Le propriétaire du chrono devra approuver votre appareil.</p></details>
-<details><summary>Entrer un code de session</summary><label for="share-code">Code affiché sur l’appareil qui a lancé le chrono</label><input id="share-code" class="ct-entry-input" type="text" maxlength="12" autocapitalize="characters" autocomplete="off" disabled></details>
+<details><summary>Détecter les écrans sur le même réseau Wi-Fi</summary><p>Les appareils compatibles détectés s’afficheront ici. La détection ne donne pas accès au chrono : l’hôte doit approuver la connexion.</p></details>
+<details><summary>Associer manuellement</summary>
+<div class="ct-entry-options">
+<details><summary>Créer un code</summary><p>Démarrez votre propre session et donnez son code aux appareils que vous souhaitez connecter. Vous approuvez chaque appareil depuis celui qui a lancé le chrono.</p></details>
+<details><summary>Entrer un code</summary><p>Rejoignez le chrono de quelqu’un d’autre avec son code. Attendez l’autorisation de l’hôte.</p><label for="share-code">Code affiché par l’hôte</label><input id="share-code" class="ct-entry-input" type="text" maxlength="12" autocapitalize="characters" autocomplete="off" disabled></details>
+</div></details>
 </div>
 <p class="ct-entry-note"><strong>Aperçu de la configuration.</strong> La recherche et la connexion par code ne sont pas encore disponibles dans cette version.</p>
 <div class="ct-entry-options"><a class="ct-entry-link ct-primary" href="?mode=timer">Ouvrir le chrono sur cet appareil</a><a class="ct-entry-link" href="./">Retour au choix du mode</a></div>
