@@ -39,9 +39,9 @@ function upcomingClubEvents(day){
 }
 
 function agendaEntries(data,now,day) {
- const fixtures=data.filter(r=>!['completed','cancelled','postponed'].includes(r.status)&&!isDone(r)&& (matchState(r)?.matchstatus==='playing'||(r.endAt?new Date(r.endAt)>now:r.date>=day)))
-  .map(r=>({...r,kind:'match',start:r.date,end:r.date}));
- return [...fixtures,...upcomingClubEvents(day)].sort((a,b)=>a.start.localeCompare(b.start)||(a.time||'99:99').localeCompare(b.time||'99:99'));
+ const competitions=scores?.upcomingEntries(data,now)||data.filter(r=>!['completed','cancelled','postponed'].includes(r.status)&&(r.endAt?new Date(r.endAt)>now:r.date>=day)).map(r=>({...r,kind:'match',start:r.date,end:r.date}));
+ const club=upcomingClubEvents(day).filter(r=>r.kind!=='regional'||!scores);
+ return [...competitions,...club].sort((a,b)=>a.start.localeCompare(b.start)||(a.time||'99:99').localeCompare(b.time||'99:99'));
 }
 const parisDay=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'});
 const agendaDate=date=>format(date,{dateStyle:'long'});
