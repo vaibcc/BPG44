@@ -1,0 +1,3 @@
+# Adhésion papier
+
+Ajout demandé : paiement en espèces ou par chèque, en complément de HelloAsso. Les tarifs et la saison sont repris de data/membership.json. Les coordonnées sont traitées uniquement dans le navigateur ; aucun formulaire envoyé, aucun stockage local ni journalisation des données. Le PDF A4 est généré localement à partir d'un canvas (document raster imprimable). Le représentant légal est demandé si l'adhérent est mineur. La fiche signée et le règlement sont remis au trésorier ou à un membre du comité directeur. Il ne s'agit pas d'un justificatif de paiement ni d'une licence délivrée. La fiche interne et les pièces complémentaires éventuellement exigées par la FFB doivent être validées par le club. Aucune promotion saisonnière ajoutée.

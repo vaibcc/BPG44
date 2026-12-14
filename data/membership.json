@@ -68,5 +68,16 @@
     }
   ],
   "passSportSource": "https://billard-presquile-guerande.fr/les-packs-billard/",
-  "publicHelloAssoProfile": "https://www.helloasso.com/associations/billard-presqu-ile-guerande"
+  "publicHelloAssoProfile": "https://www.helloasso.com/associations/billard-presqu-ile-guerande",
+  "paymentMethods": [
+    "HelloAsso",
+    "Espèces",
+    "Chèque"
+  ],
+  "paperRegistration": {
+    "enabled": true,
+    "delivery": "Trésorier ou membre du comité directeur",
+    "storage": "Aucune transmission ni conservation des données par le site",
+    "requiresHandwrittenSignature": true
+  }
 }
