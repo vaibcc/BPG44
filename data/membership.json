@@ -18,8 +18,8 @@
       "name": "Anglais",
       "price": 100,
       "features": [
-        "Licence FFB et adhésion au club",
-        "École de billard",
+        "Adhésion au club",
+        "École",
         "Blackball à tarif réduit",
         "Accès aux compétitions FFB"
       ]
@@ -29,9 +29,8 @@
       "name": "Anglais + américain",
       "price": 200,
       "features": [
-        "Licence FFB et adhésion au club",
-        "Accès illimité à la salle de Saint-Joachim",
-        "Accès 24h/24 à Saint-Joachim"
+        "Pack 1 inclus",
+        "Billard américain à Saint-Joachim"
       ]
     },
     {
@@ -39,8 +38,7 @@
       "name": "Multidisciplines",
       "price": 300,
       "features": [
-        "Licence FFB et adhésion au club",
-        "Accès illimité à Saint-Joachim",
+        "Pack 2 inclus",
         "Billard français à La Turballe",
         "Accès 7j/7 à La Turballe"
       ]
@@ -63,7 +61,7 @@
       "features": [
         "Moins de 21 ans",
         "Licence FFB et adhésion",
-        "École de billard"
+        "École"
       ]
     }
   ],

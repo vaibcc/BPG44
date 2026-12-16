@@ -38,6 +38,37 @@ async function start() {
   const box = new T.Box3().setFromObject(shirt);
   const size = box.getSize(new T.Vector3());
 
+  // Subtle, reversible front-waist correction; retain the original GLB and UV atlas.
+  const waistCenter = box.getCenter(new T.Vector3());
+  const vertex = new T.Vector3();
+  const inverse = new T.Matrix4();
+  const smooth = (a, b, x) => {
+    const t = Math.max(0, Math.min(1, (x - a) / (b - a)));
+    return t * t * (3 - 2 * t);
+  };
+  shirt.traverse(node => {
+    if (!node.isMesh || node.isSkinnedMesh || !node.geometry?.attributes.position) return;
+    const geometry = node.geometry.clone();
+    const positions = geometry.attributes.position;
+    inverse.copy(node.matrixWorld).invert();
+    for (let i = 0; i < positions.count; i++) {
+      vertex.fromBufferAttribute(positions, i).applyMatrix4(node.matrixWorld);
+      const y = (vertex.y - box.min.y) / Math.max(size.y, 1e-6);
+      const x = Math.abs(vertex.x - waistCenter.x) / Math.max(size.x * .5, 1e-6);
+      const front = Math.max(0, vertex.z - waistCenter.z);
+      const waist = smooth(.08, .27, y) * (1 - smooth(.38, .58, y));
+      const central = 1 - smooth(.35, .85, x);
+      vertex.z -= front * .18 * waist * central;
+      vertex.applyMatrix4(inverse);
+      positions.setXYZ(i, vertex.x, vertex.y, vertex.z);
+    }
+    positions.needsUpdate = true;
+    geometry.computeVertexNormals();
+    geometry.computeBoundingBox();
+    geometry.computeBoundingSphere();
+    node.geometry = geometry;
+  });
+
   // The back photo occupies the top-right quadrant of this GLB's texture atlas.
   // Paint onto a private texture copy so the name follows the fabric at all angles.
   let cloth;
