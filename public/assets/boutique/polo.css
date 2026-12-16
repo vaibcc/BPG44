@@ -4,7 +4,7 @@
 .shop-shell{width:min(1360px,calc(100% - 48px));margin:auto}
 .shop-intro{padding:clamp(38px,6vw,82px) 0 24px;display:flex;justify-content:space-between;align-items:end;gap:24px}
 .shop-intro h1{font-size:clamp(43px,8vw,112px);line-height:.91;letter-spacing:-.075em;margin:12px 0 0;font-weight:780}
-.shop-intro p{max-width:360px;color:#b9d1cc;font-size:15px;line-height:1.6}
+.shop-intro p{max-width:360px;color:#c8d4d9;font-size:15px;line-height:1.6}
 .polo-experience{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr);gap:clamp(20px,4vw,70px);align-items:start;position:relative}
 .polo-story{grid-column:1;grid-row:1;min-width:0}
 .polo-step{min-height:64vh;display:flex;justify-content:center;flex-direction:column;padding:36px 0;border-top:1px solid #ffffff20;gap:18px}
@@ -12,13 +12,13 @@
 .polo-step:last-child{min-height:50vh}
 .polo-step .chapter{font-size:11px;font-weight:800;letter-spacing:.18em;color:var(--cyan)}
 .polo-step h2{font-size:clamp(34px,5.2vw,72px);line-height:1.01;margin:0;letter-spacing:-.06em;max-width:600px}
-.polo-step p{color:#c5d9d4;font-size:clamp(15px,1.4vw,18px);line-height:1.7;max-width:430px}
-.polo-swatches{display:flex;align-items:center;gap:10px;font-size:12px;color:#b9d1cc}
+.polo-step p{color:#c8d4d9;font-size:clamp(15px,1.4vw,18px);line-height:1.7;max-width:430px}
+.polo-swatches{display:flex;align-items:center;gap:10px;font-size:12px;color:#c8d4d9}
 .polo-swatches i{width:24px;height:24px;border:1px solid #ffffff50;border-radius:50%;display:block}
-.polo-feature{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#b9d1cc}
+.polo-feature{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#c8d4d9}
 .polo-feature span{border:1px solid #ffffff28;border-radius:999px;padding:8px 12px}
-.polo-stage{grid-column:2;grid-row:1;position:sticky;top:100px;border-radius:24px;min-width:0;background:radial-gradient(ellipse at 50% 35%,#225650 0,#123a38 45%,#07191e 80%);border:1px solid #aee6dd40;overflow:hidden;box-shadow:0 24px 80px #0005}
-.polo-stage-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 22px 0;position:relative;z-index:2;font-size:10px;letter-spacing:.13em;color:#a9c5be}
+.polo-stage{grid-column:2;grid-row:1;position:sticky;top:100px;border-radius:24px;min-width:0;background:radial-gradient(ellipse at 50% 35%,#26383c 0,#202528 45%,#121212 80%);border:1px solid #00caf340;overflow:hidden;box-shadow:0 24px 80px #0005}
+.polo-stage-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 22px 0;position:relative;z-index:2;font-size:10px;letter-spacing:.13em;color:#c8d4d9}
 .polo-stage-top strong{color:var(--cyan)}
 .polo-view{height:clamp(410px,58vh,650px);position:relative;overflow:hidden}
 .polo-view canvas{width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;outline-offset:-5px}
@@ -26,29 +26,29 @@
 .polo-view canvas:focus-visible{outline:2px solid var(--cyan)}
 .polo-fallback{height:100%;width:100%;display:flex;align-items:center;justify-content:center;position:absolute;inset:0;padding:16px;flex-direction:column;gap:10px}
 .polo-fallback img{width:100%;height:calc(100% - 34px);object-fit:contain;min-height:0;border-radius:14px}
-.polo-fallback span{font-size:12px;color:#c5d9d4}
+.polo-fallback span{font-size:12px;color:#c8d4d9}
 .polo-fallback[hidden],.polo-controls[hidden]{display:none}
-.polo-status{font-size:12px;color:#b9d1cc;padding:0 22px 12px}
-.polo-controls{display:flex;flex-direction:column;gap:12px;padding:14px 20px 20px;border-top:1px solid #ffffff14;background:#07191edd}
+.polo-status{font-size:12px;color:#c8d4d9;padding:0 22px 12px}
+.polo-controls{display:flex;flex-direction:column;gap:12px;padding:14px 20px 20px;border-top:1px solid #ffffff14;background:#121212dd}
 .polo-buttons{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.polo-buttons button{font:inherit;font-size:12px;color:#e4ece8;background:#123a38;border:1px solid #ffffff26;border-radius:999px;padding:9px 13px;cursor:pointer}
+.polo-buttons button{font:inherit;font-size:12px;color:#e8edf0;background:#202528;border:1px solid #ffffff26;border-radius:999px;padding:9px 13px;cursor:pointer}
 .polo-buttons button[aria-pressed=true]{color:var(--ink);background:var(--cyan);border-color:var(--cyan);font-weight:700}
 .polo-buttons button:focus-visible,.polo-controls input:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
-.polo-range{display:flex;align-items:center;gap:12px;font-size:12px;color:#c5d9d4}
+.polo-range{display:flex;align-items:center;gap:12px;font-size:12px;color:#c8d4d9}
 .polo-range input{flex:1;min-width:0;accent-color:var(--cyan)}
 .polo-range output{min-width:42px;text-align:right;font-variant-numeric:tabular-nums}
-.polo-name{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:#c5d9d4}
-.polo-name input{font:inherit;min-width:0;flex:1;background:#102825;color:#fff;border:1px solid #ffffff40;border-radius:8px;padding:9px 12px}
-.polo-note{padding:20px 0 28px;color:#a9c5be;font-size:13px;line-height:1.6}
+.polo-name{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:#c8d4d9}
+.polo-name input{font:inherit;min-width:0;flex:1;background:#181a1b;color:#fff;border:1px solid #ffffff40;border-radius:8px;padding:9px 12px}
+.polo-note{padding:20px 0 28px;color:#c8d4d9;font-size:13px;line-height:1.6}
 .polo-reference{padding:52px 0 72px;border-top:1px solid #ffffff20}
 .polo-reference h2{font-size:clamp(28px,4vw,48px);margin:12px 0 24px}
 .polo-reference-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
-.polo-reference figure{margin:0;overflow:hidden;border-radius:15px;background:#123a38;border:1px solid #ffffff18}
+.polo-reference figure{margin:0;overflow:hidden;border-radius:15px;background:#202528;border:1px solid #ffffff18}
 .polo-reference img{width:100%;height:clamp(170px,23vw,300px);object-fit:cover;display:block}
-.polo-reference figcaption{font-size:13px;padding:14px;color:#c5d9d4}
-.polo-order{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:22px;border:1px solid #aee6dd55;padding:clamp(25px,4vw,50px);border-radius:20px;background:#123a38;margin:0 0 60px}
+.polo-reference figcaption{font-size:13px;padding:14px;color:#c8d4d9}
+.polo-order{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:22px;border:1px solid #00caf355;padding:clamp(25px,4vw,50px);border-radius:20px;background:#202528;margin:0 0 60px}
 .polo-order h2{font-size:clamp(25px,3vw,42px);margin:0 0 12px}
-.polo-order p{max-width:680px;color:#c5d9d4;line-height:1.6}
+.polo-order p{max-width:680px;color:#c8d4d9;line-height:1.6}
 @media(max-width:850px){.shop-shell{width:calc(100% - 28px)}.shop-intro{display:block}.shop-intro p{margin:18px 0}.polo-experience{display:flex;flex-direction:column;gap:20px}.polo-stage{position:relative;top:auto;width:100%;order:-1}.polo-view{height:clamp(350px,58vh,540px)}.polo-step,.polo-step:first-child,.polo-step:last-child{min-height:auto;padding:35px 5px}.polo-reference-grid{grid-template-columns:1fr}.polo-reference img{height:auto;max-height:420px;object-fit:contain}.polo-stage-top{padding:15px 14px 0}.polo-controls{padding:12px 14px}.polo-buttons button{padding:8px 11px}}
 @media(prefers-reduced-motion:reduce){.shop-page *{scroll-behavior:auto!important}}
 
@@ -57,34 +57,34 @@
 /* Collection carousel V2: a single stage and a single WebGL context. */
 .collection-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;padding:clamp(35px,5vw,70px) 0 25px}
 .collection-heading h1{font-size:clamp(48px,8vw,112px);letter-spacing:-.08em;line-height:.95;margin:8px 0 0}.collection-heading h1 span{color:var(--cyan)}
-.collection-heading p{color:#c5d9d4;line-height:1.55}
-.collection-hero{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(210px,.7fr) minmax(0,1.3fr);gap:20px;align-items:center;padding:clamp(18px,3vw,40px);border:1px solid #aee6dd40;border-radius:26px;overflow:hidden;background:radial-gradient(ellipse at 68% 43%,#225650 0%,#123a38 34%,#07191e 80%);min-height:650px}
-.collection-backword{position:absolute;inset:0;display:grid;place-items:center;z-index:-1;pointer-events:none;color:#aee6dd0e;font-size:clamp(70px,16vw,230px);font-weight:850;letter-spacing:-.09em;white-space:nowrap;overflow:hidden}
+.collection-heading p{color:#c8d4d9;line-height:1.55}
+.collection-hero{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(210px,.7fr) minmax(0,1.3fr);gap:20px;align-items:center;padding:clamp(18px,3vw,40px);border:1px solid #00caf340;border-radius:26px;overflow:hidden;background:radial-gradient(ellipse at 68% 43%,#26383c 0%,#202528 34%,#121212 80%);min-height:650px}
+.collection-backword{position:absolute;inset:0;display:grid;place-items:center;z-index:-1;pointer-events:none;color:#00caf30e;font-size:clamp(70px,16vw,230px);font-weight:850;letter-spacing:-.09em;white-space:nowrap;overflow:hidden}
 .collection-info{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:17px;padding:14px 0}
-.collection-count{font:700 12px/1.3 system-ui,sans-serif;letter-spacing:.14em;color:#aee6dd}
-.collection-badge{display:inline-flex;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border:1px solid #aee6dd65;border-radius:999px;color:#c5e8df}
+.collection-count{font:700 12px/1.3 system-ui,sans-serif;letter-spacing:.14em;color:#00caf3}
+.collection-badge{display:inline-flex;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border:1px solid #00caf365;border-radius:999px;color:#67e5fa}
 .collection-info h2{font-size:clamp(38px,5vw,76px);line-height:.98;letter-spacing:-.065em;margin:0;overflow-wrap:anywhere}
-.collection-info p{max-width:400px;color:#c5d9d4;line-height:1.65;font-size:15px}
+.collection-info p{max-width:400px;color:#c8d4d9;line-height:1.65;font-size:15px}
 .collection-info .collection-subtitle{color:var(--cyan);font-size:13px;font-weight:700;letter-spacing:.06em}
-.collection-info .collection-disclaimer{font-size:12px;color:#a9c5be}
+.collection-info .collection-disclaimer{font-size:12px;color:#c8d4d9}
 .collection-stage{min-width:0;position:relative;z-index:1}.collection-stage .polo-view{height:clamp(360px,53vh,560px)}
-.collection-stage .polo-controls{background:#07191e90;border-radius:14px}.collection-stage .polo-stage-top{padding:10px 0 0}.collection-stage .polo-status{padding:0 0 8px}
+.collection-stage .polo-controls{background:#12121290;border-radius:14px}.collection-stage .polo-stage-top{padding:10px 0 0}.collection-stage .polo-status{padding:0 0 8px}
 .collection-arrows{display:flex;gap:10px;justify-content:flex-end;grid-column:1/-1}
-.collection-arrows button{height:52px;width:52px;border-radius:50%;border:1px solid #aee6dd80;background:#07191e;color:#aee6dd;font-size:23px;cursor:pointer}
-.collection-arrows button:hover{background:#aee6dd;color:#07191e}
-.collection-index{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;border-top:1px solid #aee6dd35;padding-top:16px}
-.collection-index button{font:inherit;text-align:left;background:#07191e80;border:1px solid #aee6dd25;border-radius:12px;padding:12px 10px;min-width:0;color:#e4ece8;cursor:pointer;display:flex;flex-direction:column;gap:6px;min-height:85px}
-.collection-index button[aria-pressed=true]{border-color:#aee6dd;background:#123a38;box-shadow:inset 0 3px #aee6dd}
-.collection-index button span{font-size:10px;color:#aee6dd;letter-spacing:.12em}.collection-index button strong{font-size:13px;overflow-wrap:anywhere}.collection-index button small{font-size:10px;color:#b9d1cc}
-.collection-reference{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,5vw,60px);padding:56px 0;border-bottom:1px solid #aee6dd30}
-.collection-reference figure{margin:0}.collection-reference img{width:100%;max-height:350px;object-fit:contain;background:#123a38;border-radius:18px}.collection-reference figcaption{font-size:12px;color:#a9c5be;padding:10px 0}
-.collection-reference h2,.collection-catalog h2{font-size:clamp(30px,4vw,54px);line-height:1.08;margin:12px 0 20px}.collection-reference p{color:#c5d9d4;line-height:1.7;margin-bottom:24px}
+.collection-arrows button{height:52px;width:52px;border-radius:50%;border:1px solid #00caf380;background:#121212;color:#00caf3;font-size:23px;cursor:pointer}
+.collection-arrows button:hover{background:#00caf3;color:#121212}
+.collection-index{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;border-top:1px solid #00caf335;padding-top:16px}
+.collection-index button{font:inherit;text-align:left;background:#12121280;border:1px solid #00caf325;border-radius:12px;padding:12px 10px;min-width:0;color:#e8edf0;cursor:pointer;display:flex;flex-direction:column;gap:6px;min-height:85px}
+.collection-index button[aria-pressed=true]{border-color:#00caf3;background:#202528;box-shadow:inset 0 3px #00caf3}
+.collection-index button span{font-size:10px;color:#00caf3;letter-spacing:.12em}.collection-index button strong{font-size:13px;overflow-wrap:anywhere}.collection-index button small{font-size:10px;color:#c8d4d9}
+.collection-reference{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,5vw,60px);padding:56px 0;border-bottom:1px solid #00caf330}
+.collection-reference figure{margin:0}.collection-reference img{width:100%;max-height:350px;object-fit:contain;background:#202528;border-radius:18px}.collection-reference figcaption{font-size:12px;color:#c8d4d9;padding:10px 0}
+.collection-reference h2,.collection-catalog h2{font-size:clamp(30px,4vw,54px);line-height:1.08;margin:12px 0 20px}.collection-reference p{color:#c8d4d9;line-height:1.7;margin-bottom:24px}
 .collection-catalog{padding:45px 0 65px}.collection-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.collection-list article{background:#123a38;border:1px solid #aee6dd35;border-radius:18px;padding:22px;display:flex;flex-direction:column;align-items:start;gap:15px}.collection-list article h3{font-size:24px;margin:6px 0 12px}.collection-list article p{color:#c5d9d4;line-height:1.6}.collection-list article button{margin-top:auto;border-radius:999px;cursor:pointer;background:transparent}
+.collection-list article{background:#202528;border:1px solid #00caf335;border-radius:18px;padding:22px;display:flex;flex-direction:column;align-items:start;gap:15px}.collection-list article h3{font-size:24px;margin:6px 0 12px}.collection-list article p{color:#c8d4d9;line-height:1.6}.collection-list article button{margin-top:auto;border-radius:999px;cursor:pointer;background:transparent}
 .collection-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.collection-info [hidden],.collection-stage [hidden]{display:none!important}
-.collection-index button:focus-visible,.collection-arrows button:focus-visible,.collection-list button:focus-visible{outline:2px solid #aee6dd;outline-offset:3px}
+.collection-index button:focus-visible,.collection-arrows button:focus-visible,.collection-list button:focus-visible{outline:2px solid #00caf3;outline-offset:3px}
 @media(max-width:850px){.collection-heading{align-items:flex-start;flex-direction:column;gap:10px}.collection-hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:16px;gap:14px}.collection-stage{order:-2}.collection-arrows{order:-1;justify-content:space-between}.collection-index{grid-template-columns:repeat(3,minmax(0,1fr))}.collection-info h2{font-size:42px}.collection-stage .polo-view{height:clamp(300px,48vh,460px)}.collection-reference{grid-template-columns:1fr}.collection-list{grid-template-columns:1fr}.collection-index button{min-height:70px}}
 @media(max-width:380px){.collection-index{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Boutique V3: polo first, other articles text-only. */
-.shop-products{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:start;gap:clamp(18px,3vw,40px);padding-bottom:64px}.shop-products .polo-only{display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:18px;background:radial-gradient(ellipse at 50% 30%,#315058 0%,#123038 42%,#07191e 85%)}.polo-only .collection-stage{width:100%;order:0}.polo-only .collection-info{order:1;padding:0}.polo-only .collection-info h2{font-size:clamp(32px,4vw,54px)}.polo-only .collection-stage .polo-view{height:clamp(300px,45vh,500px)}.shop-text-catalog{padding:10px 0}.shop-text-catalog>p{color:#c5d9d4;line-height:1.6;margin-bottom:20px}.shop-text-catalog .collection-list{display:grid;grid-template-columns:1fr;gap:10px}.shop-text-catalog .collection-list article{padding:14px 16px;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}.shop-text-catalog .collection-list h3{margin:0;font-size:17px}.shop-text-catalog a{white-space:nowrap;font-size:12px}.shop-text-catalog a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}@media(max-width:850px){.shop-products{grid-template-columns:1fr}.shop-text-catalog{padding:0}.polo-only .collection-stage .polo-view{height:clamp(290px,44vh,440px)}}
+.shop-products{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:start;gap:clamp(18px,3vw,40px);padding-bottom:64px}.shop-products .polo-only{display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:18px;background:radial-gradient(ellipse at 50% 30%,#32616c 0%,#202528 42%,#121212 85%)}.polo-only .collection-stage{width:100%;order:0}.polo-only .collection-info{order:1;padding:0}.polo-only .collection-info h2{font-size:clamp(32px,4vw,54px)}.polo-only .collection-stage .polo-view{height:clamp(300px,45vh,500px)}.shop-text-catalog{padding:10px 0}.shop-text-catalog>p{color:#c8d4d9;line-height:1.6;margin-bottom:20px}.shop-text-catalog .collection-list{display:grid;grid-template-columns:1fr;gap:10px}.shop-text-catalog .collection-list article{padding:14px 16px;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}.shop-text-catalog .collection-list h3{margin:0;font-size:17px}.shop-text-catalog a{white-space:nowrap;font-size:12px}.shop-text-catalog a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}@media(max-width:850px){.shop-products{grid-template-columns:1fr}.shop-text-catalog{padding:0}.polo-only .collection-stage .polo-view{height:clamp(290px,44vh,440px)}}
