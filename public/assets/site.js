@@ -9,7 +9,7 @@ const a=(label,dest,cls)=>{const n=document.createElement('a');n.textContent=lab
 const group=(label,items)=>{const d=document.createElement('details');d.className='bpg-nav-dropdown';const s=document.createElement('summary');s.textContent=label;d.append(s);const panel=document.createElement('div');panel.className='bpg-nav-panel';for(const item of items){if(typeof item==='string'){const h=document.createElement('span');h.className='bpg-nav-heading';h.textContent=item;panel.append(h)}else panel.append(a(item[0],item[1]))}if(panel.querySelector('[aria-current]'))s.classList.add('bpg-nav-current');d.append(panel);return d};
 const club=group('Le Club',['Découvrir',['Présentation & disciplines','#club'],['Nos équipes','#equipes-2026-2027'],['Comité directeur','comite-directeur/'],['Nos partenaires','partenaires/'],['Galerie photos','galerie/'],'Ressources & services',['Documents & règlements','academie/reglements-ffb/'],['Nos applications · Chief Timer','chief-timer/'],['Horaires & tarifs','les-packs-billard/'],['Contact & accès','#contact']]);
 const agenda=a('Agenda & résultats','competitions/');
-const school=a('École','ecole/');
+const school=a('École de billard','ecole/');
 nav.replaceChildren(a('Accueil','./'),a('Actualités','blog/'),agenda,school,a('Boutique','boutique/'),club);
 const old=shell.querySelector('.bpg-nav-actions');if(old)old.remove();else shell.querySelector('.nav-cta')?.remove();
 const actions=document.createElement('div');actions.className='bpg-nav-actions';actions.append(a('Adhérer ↗','les-packs-billard/','button small nav-cta'),a('Chief Timer','chief-timer/','button small nav-cta chief-timer-cta'));shell.append(actions);shell.classList.add('bpg-nav-v2');
